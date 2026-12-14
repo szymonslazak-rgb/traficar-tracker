@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trafficar w Warszawie: flota i zamówienia</title>
+<style>
+:root {
+  --bg: #f6f6f8; --card: #fff; --fg: #17171c; --muted: #61616d; --line: #e3e3ea;
+  --accent: #22a566; --accent-soft: #e7f8ef; --accent-fg: #fff; --chip: #ececf2; --warn: #b45309; --strong: #eefaf4;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121216; --card: #1b1b21; --fg: #eeeef3; --muted: #9c9cab; --line: #2c2c36;
+    --accent: #34d186; --accent-soft: #142c20; --accent-fg: #0b1f14; --chip: #23232b; --warn: #f59e0b; --strong: #172a20; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 16px 64px; display: flex; flex-direction: column; gap: 32px; }
+h1 { margin: 0; font-size: 26px; letter-spacing: -0.01em; }
+h2 { margin: 0; font-size: 19px; }
+p { margin: 0; }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+.small { font-size: 12.5px; line-height: 1.5; }
+.picker { display: flex; flex-direction: column; gap: 10px; background: var(--chip); border-radius: 14px; padding: 14px; margin-top: 14px; }
+.picker .label { font-size: 12px; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; color: var(--muted); }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; }
+button, input { font: inherit; }
+button.chip { border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; background: var(--card); color: var(--fg); cursor: pointer; font-size: 14px; transition: background 0.15s, border-color 0.15s; }
+button.chip:hover { border-color: var(--accent); }
+button.chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); font-weight: 600; }
+label.date { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+input[type=date] { height: 34px; border: 1px solid var(--line); border-radius: 10px; padding: 0 10px; background: var(--card); color: var(--fg); }
+.city-switch { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 18px; }
+.city-btn { text-align: left; border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 16px; padding: 14px 16px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; transition: border-color 0.15s, box-shadow 0.15s; }
+.city-btn:hover { border-color: var(--accent); }
+.city-btn .name { font-size: 17px; font-weight: 700; }
+.city-btn .sub { font-size: 12.5px; color: var(--muted); }
+.city-btn.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--accent-soft); }
+.city-btn.on .name { color: var(--accent); }
+a.lang { display: inline-block; font-size: 12.5px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--accent); background: var(--card); }
+.table-wrap { overflow-x: auto; margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+table { border-collapse: collapse; width: 100%; min-width: 720px; }
+th, td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { font-weight: 600; font-size: 13px; color: var(--muted); background: var(--card); }
+th.c { text-align: center; }
+td.n { font-variant-numeric: tabular-nums; }
+.sep { border-left: 1px solid var(--line); }
+tr.strong td { background: var(--strong); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.badge { display: inline-block; margin-left: 8px; padding: 0 8px; border: 1px solid var(--line); border-radius: 999px; font-size: 11.5px; color: var(--muted); }
+.warn { color: var(--warn); }
+.empty { padding: 18px 12px; color: var(--muted); }
+section.block { scroll-margin-top: 12px; }
+section.block > .hint { margin-top: 4px; max-width: 760px; }
+.notes { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; }
+.heat-map { height: 480px; margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); z-index: 0; }
+.heat-legend { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+.heat-bar { width: 160px; height: 10px; border-radius: 999px; background: linear-gradient(90deg, #22c55e, #eab308 50%, #ef4444); }
+</style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="h1">Trafficar w Warszawie</h1>
+    <p class="muted" id="meta"></p>
+    <div class="city-switch" id="cities"></div>
+    <div class="row" style="margin-top:12px"><a class="lang" id="switch" href="#"></a></div>
+    <div class="picker" id="global"></div>
+  </header>
+  <section class="block" id="fleet"></section>
+  <section class="block" id="orders"></section>
+  <section class="block" id="models"></section>
+  <section class="block" id="heat"></section>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script id="data" type="application/json">__DATA__</script>
+
+<script id="calc">
+var STRINGS = {
+  pl: {
+    locale: "pl-PL",
+    heatShow: "Pokaż",
+    heatPickup: "Odbiory",
+    heatDropoff: "Zwroty",
+    heatSummaryPickup: "W tym okresie: {0} odbiorów w {1} strefach siatki (krok {2} m).",
+    heatSummaryDropoff: "W tym okresie: {0} zwrotów w {1} strefach siatki (krok {2} m).",
+    heatEmpty: "Brak przejazdów ze współrzędnymi w tym okresie. Dane zaczynają się zbierać od zmiany kolektora.",
+    heatHint: "Każde kółko to oczko siatki (promień {0} m). Wielkość i kolor kółka pokazują natężenie przejazdów. Odbiór to miejsce wzięcia auta, zwrot to miejsce oddania.",
+    heatLegend: "Od małego zielonego kółka (mało) do dużego czerwonego (dużo). Najedź na kółko, żeby zobaczyć liczbę.",
+    heatLegendLow: "mniej",
+    heatLegendHigh: "więcej",
+    titleSuffix: "flota i zamówienia",
+    h1City: { warszawa: "Trafficar w Warszawie", trojmiasto: "Trafficar w Trójmieście", krakow: "Trafficar w Krakowie", poznan: "Trafficar w Poznaniu", wroclaw: "Trafficar we Wrocławiu" },
+    switchLabel: "English",
+    dash: "—",
+    cityNames: { warszawa: { name: "Warszawa" }, trojmiasto: { name: "Trójmiasto" }, krakow: { name: "Kraków" }, poznan: { name: "Poznań" }, wroclaw: { name: "Wrocław" } },
+    scopeAll: "Okres dla wszystkich tabel",
+    scopeOne: "Okres tej tabeli",
+    presets: { "7": "7 dni", "14": "14 dni", "30": "30 dni", month: "Ten miesiąc", prev: "Poprzedni miesiąc", all: "Od początku danych" },
+    from: "Od", to: "Do", showAs: "Pokaż jako",
+    by: { day: "Dzień po dniu", week: "Tygodnie", month: "Miesiące" },
+    rangeEmpty: "W tym okresie nie ma dni, które da się porównać. Zestawienia zaczynają się od {0}.",
+    rangeToday: "Pokazuję {0} – {1}. Nie ma jeszcze zakończonej doby, więc widać tylko dzisiejszy, trwający dzień. Podsumowanie okresu pojawi się po północy.",
+    showing: "Pokazuję {0} – {1}.",
+    lowCoverage: " {0} z {1} zakończonych dni ma pokrycie odczytów mapy poniżej {2}%, więc dane Trafficara z tych dni są niedoszacowane.",
+    partial: "trwa",
+    total: "Razem",
+    allPeriod: "Cały wybrany okres",
+    emptyDays: "W tym okresie nie ma jeszcze zakończonej doby.",
+    emptyModels: "W tym okresie nie ma jeszcze zakończonej doby z odczytami.",
+    basisClosed: "Liczone z {0} zakończonych dób z odczytami.",
+    basisToday: "Liczone z dzisiejszego, trwającego dnia; od jutra tylko z zakończonych dób.",
+    weekPart: " (część tygodnia)",
+    electric: "elektryczny",
+    hPeriod: "Okres", hTraficar: "Trafficar", hFleet: "Flota",
+    hFree: "Śr. wolnych na mapie", hCoverage: "Pokrycie mapy",
+    hOrders: "Zamówień", hPerCar: "Na auto", hPerCarDay: "Na auto na dobę",
+    hModel: "Model", hType: "Rodzaj", hCarsInFleet: "Aut we flocie", hOrdersInPeriod: "Zamówień w okresie",
+    hShare: "Udział w zamówieniach", hOrdersPerDay: "Zamówień na dobę",
+    metaGenerated: "Stan na {0}",
+    metaCountFromTr: ". Zamówienia Trafficara liczone od {0}: od tej chwili odczyty idą bez przerw i według obecnej reguły. Wcześniejsze zamówienia są pominięte.",
+    metaNoCountFrom: ".",
+    metaToday: " Dzisiejszy wiersz rośnie na bieżąco: Trafficar do {0}",
+    metaTail: ". Strona sama się przeładowuje co 5 minut.",
+    sectionTitles: { fleet: "Wielkość floty", orders: "Zamówienia i zamówienia na auto", models: "Zamówienia Trafficara według modelu", heat: "Mapa odbiorów i zwrotów" },
+    sectionHints: {
+      fleet: "Trafficar: auta carsharingowe w mieście, które widać na mapie danego dnia lub dobę wcześniej, oraz średnia liczba wolnych aut z odczytów. Hulajnogi są pominięte.",
+      orders: "Zamówienie Trafficara to każde zniknięcie auta z mapy trwające co najmniej 5 minut, bez względu na to, gdzie auto wróciło. Liczy się od chwili, gdy minęło 5 minut, także gdy auto jeszcze nie wróciło, w dniu startu. Od liczby dziennej odejmujemy 30 zniknięć na dobę na mycie i logistykę obsługi (proporcjonalnie w niepełnym dniu). Na auto to zamówienia podzielone przez flotę z tego samego okresu.",
+      models: "Podział przejazdów Trafficara na modele aut, liczony z zakończonych dób wybranego okresu. Aut we flocie to stan z ostatniej doby okresu, a „na auto na dobę” uwzględnia, od kiedy dane auto jest we flocie."
+    }
+  },
+  en: {
+    locale: "en-GB",
+    heatShow: "Show",
+    heatPickup: "Pickups",
+    heatDropoff: "Dropoffs",
+    heatSummaryPickup: "In this period: {0} pickups in {1} grid cells ({2} m radius).",
+    heatSummaryDropoff: "In this period: {0} dropoffs in {1} grid cells ({2} m radius).",
+    heatEmpty: "No trips with coordinates in this period. Data starts collecting after the collector change.",
+    heatHint: "Each circle represents a grid cell ({0} m radius). Circle size and color show trip density. A pickup is where the car was taken, a dropoff is where it came back.",
+    heatLegend: "From small green circle (low) to large red circle (high). Hover a circle to see the count.",
+    heatLegendLow: "fewer",
+    heatLegendHigh: "more",
+    titleSuffix: "fleet and orders",
+    h1City: { warszawa: "Trafficar in Warsaw", trojmiasto: "Trafficar in the Tri-City", krakow: "Trafficar in Krakow", poznan: "Trafficar in Poznan", wroclaw: "Trafficar in Wroclaw" },
+    switchLabel: "Polski",
+    dash: "—",
+    cityNames: { warszawa: { name: "Warsaw" }, trojmiasto: { name: "Tri-City" }, krakow: { name: "Krakow" }, poznan: { name: "Poznan" }, wroclaw: { name: "Wroclaw" } },
+    scopeAll: "Period for all tables",
+    scopeOne: "Period of this table",
+    presets: { "7": "7 days", "14": "14 days", "30": "30 days", month: "This month", prev: "Previous month", all: "Since start of data" },
+    from: "From", to: "To", showAs: "Show as",
+    by: { day: "Day by day", week: "Weeks", month: "Months" },
+    rangeEmpty: "No days in this period can be compared. Comparisons start on {0}.",
+    rangeToday: "Showing {0} – {1}. There is no closed day yet, so only today's ongoing day is shown. The period summary appears after midnight.",
+    showing: "Showing {0} – {1}.",
+    lowCoverage: " {0} of {1} closed days have map coverage below {2}%, so Trafficar data for those days is underestimated.",
+    partial: "ongoing",
+    total: "Total",
+    allPeriod: "Whole selected period",
+    emptyDays: "There is no closed day in this period yet.",
+    emptyModels: "There is no closed day with readings in this period yet.",
+    basisClosed: "Based on {0} closed days with readings.",
+    basisToday: "Based on today's ongoing day; from tomorrow only on closed days.",
+    weekPart: " (partial week)",
+    electric: "electric",
+    hPeriod: "Period", hTraficar: "Trafficar", hFleet: "Fleet",
+    hFree: "Avg. free on map", hCoverage: "Map coverage",
+    hOrders: "Orders", hPerCar: "Per car", hPerCarDay: "Per car per day",
+    hModel: "Model", hType: "Type", hCarsInFleet: "Cars in fleet", hOrdersInPeriod: "Orders in period",
+    hShare: "Share of orders", hOrdersPerDay: "Orders per day",
+    metaGenerated: "Status as of {0}",
+    metaCountFromTr: ". Traficar orders are counted from {0}: from then on readings run without gaps under the current rule. Earlier orders are excluded.",
+    metaNoCountFrom: ".",
+    metaToday: " Today's row grows live: Traficar until {0}",
+    metaTail: ". The page reloads every 5 minutes.",
+    sectionTitles: { fleet: "Fleet size", orders: "Orders and orders per car", models: "Traficar orders by model", heat: "Map of pickups and dropoffs" },
+    sectionHints: {
+      fleet: "Traficar: car-sharing cars in the city visible on the map on a given day or the day before, plus the average number of free cars from readings. Scooters are excluded.",
+      orders: "A Traficar order is every disappearance of a car from the map lasting at least 5 minutes, wherever the car came back. It counts from the moment 5 minutes have passed, including cars that have not yet returned, on the day the rental started. From each day's count we subtract 30 disappearances per day for washing and fleet service (proportionally on an incomplete day). Per car means orders divided by the fleet over the same period.",
+      models: "Traficar orders by car model, counted from closed days in the selected period. Cars in fleet are the state on the last day of the period; 'per car per day' takes into account from when each car has been in the fleet."
+    }
+  }
+};
+
+function createCalc(D) {
+  var MS = 86400000;
+  var LANG = D.lang === "en" ? "en" : "pl";
+  var T = STRINGS[LANG];
+  var LOC = T.locale;
+  var LOW = 80;
+  function num(s) { var p = s.split("-").map(Number); return Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / MS); }
+  function str(n) { return new Date(n * MS).toISOString().slice(0, 10); }
+  function monday(n) { return n - ((new Date(n * MS).getUTCDay() + 6) % 7); }
+  function mean(a) {
+    var r = a.filter(function (x) { return x !== null; });
+    return r.length ? r.reduce(function (s, x) { return s + x; }, 0) / r.length : null;
+  }
+  function ratio(a, b) { return a === null || b === null || b === 0 ? null : a / b; }
+
+  var trByDay = {};
+  D.days.forEach(function (d) { trByDay[d.day] = d; });
+  var startN = D.start ? num(D.start) : null;
+  var cars = D.cars.map(function (c) {
+    return { model: c.model, kind: c.kind, electric: c.electric, f: num(c.first), l: num(c.last) };
+  });
+
+  function inFleet(c, n) { return c.f <= n && c.l >= n - 1; }
+  function fleetOn(n) { var k = 0; for (var i = 0; i < cars.length; i++) if (inFleet(cars[i], n)) k++; return k; }
+
+  function dayRows(fromN, toN) {
+    var out = [];
+    for (var n = fromN; n <= toN; n++) {
+      var day = str(n), tr = trByDay[day], has = !!tr && tr.reads > 0;
+      out.push({
+        n: n, day: day, today: day === D.today, trHas: has,
+        trFleet: has ? fleetOn(n) : null, trFree: has ? tr.free : null, trCov: has ? tr.coverage : null,
+        trOrders: has ? tr.orders : 0,
+      });
+    }
+    return out;
+  }
+
+  function summarize(key, label, rows) {
+    var tr = rows.filter(function (r) { return r.trHas; });
+    var trOrders = tr.reduce(function (s, r) { return s + r.trOrders; }, 0);
+    var trFleet = mean(tr.map(function (r) { return r.trFleet; }));
+    var trPerDay = tr.length ? trOrders / tr.length : null;
+    return {
+      key: key, label: label, partial: false, trDays: tr.length,
+      trFleet: trFleet, trFree: mean(tr.map(function (r) { return r.trFree; })), trCov: mean(tr.map(function (r) { return r.trCov; })),
+      trOrders: trOrders, trPerDay: trPerDay,
+      trPerCar: tr.length ? ratio(trOrders, trFleet) : null, trPerCarDay: ratio(trPerDay, trFleet)
+    };
+  }
+
+  function dayLabel(n) {
+    return new Date(n * MS).toLocaleDateString(LOC, { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+  }
+  function shortDay(n) { var d = new Date(n * MS); return d.getUTCDate() + "." + String(d.getUTCMonth() + 1).padStart(2, "0"); }
+
+  function clamp(from, to) {
+    var todayN = num(D.today), f = num(from), t = Math.min(num(to), todayN);
+    if (f > t) f = t;
+    if (t - f + 1 > 366) f = t - 365;
+    if (startN !== null && f < startN) f = startN;
+    return [f, t];
+  }
+
+  function groupRows(from, to, by) {
+    var r = clamp(from, to), rows = dayRows(r[0], r[1]);
+    var closed = rows.filter(function (x) { return !x.today; });
+    var list;
+    if (by === "day") {
+      list = rows.map(function (x) { var s = summarize(x.day, dayLabel(x.n), [x]); s.partial = x.today; return s; });
+    } else {
+      var buckets = {}, order = [];
+      closed.forEach(function (x) {
+        var key = by === "week" ? String(monday(x.n)) : x.day.slice(0, 7);
+        if (!buckets[key]) { buckets[key] = []; order.push(key); }
+        buckets[key].push(x);
+      });
+      list = order.sort().map(function (key) {
+        var b = buckets[key], label;
+        if (by === "week") {
+          var mon = Number(key), first = b[0].n, last = b[b.length - 1].n;
+          label = shortDay(first) + "–" + shortDay(last) + (first !== mon || last !== mon + 6 ? T.weekPart : "");
+        } else {
+          label = new Date(b[0].n * MS).toLocaleDateString(LOC, { month: "long", year: "numeric", timeZone: "UTC" });
+        }
+        return summarize(key, label, b);
+      });
+    }
+    var low = closed.filter(function (x) { return x.trCov !== null && x.trCov < LOW; }).length;
+    return {
+      from: str(r[0]), to: str(r[1]), rows: list,
+      total: closed.length ? summarize("all", T.allPeriod, closed) : null,
+      closedDays: closed.length, lowCoverageDays: low
+    };
+  }
+
+  function models(from, to) {
+    var r = clamp(from, to);
+    var seen = dayRows(r[0], r[1]).filter(function (x) { return x.trHas; });
+    var closedRows = seen.filter(function (x) { return !x.today; });
+    var rows = closedRows.length ? closedRows : seen;
+    var by = {};
+    function get(name, meta) {
+      if (!by[name]) by[name] = { model: name, kind: meta ? meta.kind : "", electric: meta ? meta.electric : false, cars: 0, orders: 0, carDays: 0 };
+      return by[name];
+    }
+    rows.forEach(function (row) {
+      var tr = trByDay[row.day];
+      Object.keys(tr.by_model).forEach(function (m) { get(m).orders += tr.by_model[m]; });
+      cars.forEach(function (c) { if (inFleet(c, row.n)) get(c.model, c).carDays++; });
+    });
+    if (rows.length) {
+      var last = rows[rows.length - 1];
+      cars.forEach(function (c) { if (inFleet(c, last.n)) get(c.model, c).cars++; });
+    }
+    var totalOrders = 0, totalCars = 0, totalCarDays = 0;
+    Object.keys(by).forEach(function (k) { totalOrders += by[k].orders; totalCars += by[k].cars; totalCarDays += by[k].carDays; });
+    var days = rows.length;
+    var list = Object.keys(by).map(function (k) {
+      var m = by[k];
+      m.share = totalOrders ? m.orders / totalOrders : null;
+      m.perDay = days ? m.orders / days : null;
+      m.perCarDay = m.carDays ? m.orders / m.carDays : null;
+      return m;
+    }).sort(function (a, b) { return b.orders - a.orders || b.cars - a.cars || a.model.localeCompare(b.model, LOC); });
+    var total = list.length ? {
+      model: T.total, kind: "", electric: false, cars: totalCars, orders: totalOrders,
+      share: totalOrders ? 1 : null, perDay: days ? totalOrders / days : null,
+      perCarDay: totalCarDays ? totalOrders / totalCarDays : null
+    } : null;
+    return { from: str(r[0]), to: str(r[1]), rows: list, total: total, closedDays: closedRows.length, days: days };
+  }
+
+  function presets() {
+    var t = num(D.today), d = new Date(t * MS);
+    var monthStart = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1) / MS;
+    var prevStart = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - 1, 1) / MS;
+    var first = D.start || D.today;
+    function from(x) { return D.start && x < D.start ? D.start : x; }
+    return [
+      { id: "7", label: T.presets["7"], from: from(str(t - 6)), to: D.today },
+      { id: "14", label: T.presets["14"], from: from(str(t - 13)), to: D.today },
+      { id: "30", label: T.presets["30"], from: from(str(t - 29)), to: D.today },
+      { id: "month", label: T.presets.month, from: from(str(monthStart)), to: D.today },
+      { id: "prev", label: T.presets.prev, from: from(str(prevStart)), to: str(monthStart - 1) },
+      { id: "all", label: T.presets.all, from: first, to: D.today }
+    ];
+  }
+
+  return { groupRows: groupRows, models: models, presets: presets, LOW: LOW };
+}
+</script>
+
+<script>
+(function () {
+  var RAW = JSON.parse(document.getElementById("data").textContent);
+  var LANG = RAW.lang === "en" ? "en" : "pl";
+  var T = STRINGS[LANG];
+  var LOC = T.locale;
+  var CITY_DATA = RAW.cities || { warszawa: RAW };
+  var KNOWN_CITIES = ["warszawa", "krakow", "wroclaw", "poznan", "trojmiasto"];
+  var CITY_ORDER = KNOWN_CITIES.filter(function (id) { return CITY_DATA[id]; })
+    .concat(Object.keys(CITY_DATA).filter(function (id) { return KNOWN_CITIES.indexOf(id) < 0; }));
+  var CITY = CITY_DATA[RAW.default] ? RAW.default : CITY_ORDER[0];
+  var D, calc, presets;
+
+  function useCity(id) {
+    CITY = id;
+    D = Object.assign({ lang: LANG }, CITY_DATA[id]);
+    calc = createCalc(D);
+    presets = calc.presets();
+  }
+
+  useCity(CITY);
+
+  var BY = [["day", T.by.day], ["week", T.by.week], ["month", T.by.month]];
+  var SECTIONS = ["fleet", "orders", "models", "heat"];
+  var WITH_BY = { fleet: true, orders: true, models: false, heat: false };
+
+  var state, initial;
+  function resetState() {
+    initial = presets.filter(function (p) { return p.id === "14"; })[0];
+    state = { global: { preset: "14", from: initial.from, to: initial.to, by: "day" } };
+    SECTIONS.forEach(function (id) { state[id] = { preset: "14", from: initial.from, to: initial.to, by: "day", mode: "pickup" }; });
+  }
+  resetState();
+
+  function fill(s) {
+    var args = Array.prototype.slice.call(arguments, 1);
+    return s.replace(/\{(\d)\}/g, function (m, i) { return args[Number(i)]; });
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function fmt(v, digits) {
+    if (v === null || v === undefined) return T.dash;
+    return v.toLocaleString(LOC, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  }
+  function pct(v) { return v === null ? T.dash : fmt(v, 1) + "%"; }
+  function day(s) {
+    if (!s) return T.dash;
+    if (LANG === "en") return new Date(s + "T00:00:00Z").toLocaleDateString(LOC, { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+    var p = s.split("-"); return p[2] + "." + p[1] + "." + p[0];
+  }
+
+  function cityButtons() {
+    return CITY_ORDER.map(function (id) {
+      var names = T.cityNames[id] || { name: id };
+      return '<button class="city-btn' + (id === CITY ? " on" : "") + '" data-city="' + id + '"><span class="name">' +
+        esc(names.name) + "</span></button>";
+    }).join("");
+  }
+
+  function picker(scope, withBy) {
+    var st = state[scope], pre = scope === "global" ? T.scopeAll : T.scopeOne;
+    var html = '<div class="label">' + pre + "</div><div class=\"row\">";
+    presets.forEach(function (p) {
+      html += '<button class="chip' + (st.preset === p.id ? " on" : "") + '" data-scope="' + scope + '" data-preset="' + p.id + '">' + p.label + "</button>";
+    });
+    html += '</div><div class="row"><label class="date">' + T.from + '<input type="date" data-scope="' + scope + '" data-edge="from" value="' + st.from + '" min="' + (D.start || "") + '" max="' + D.today + '"></label>' +
+      '<label class="date">' + T.to + '<input type="date" data-scope="' + scope + '" data-edge="to" value="' + st.to + '" min="' + (D.start || "") + '" max="' + D.today + '"></label></div>';
+    if (withBy) {
+      html += '<div class="row"><span class="small muted" style="align-self:center;margin-right:4px">' + T.showAs + "</span>";
+      BY.forEach(function (b) {
+        html += '<button class="chip' + (st.by === b[0] ? " on" : "") + '" data-scope="' + scope + '" data-by="' + b[0] + '">' + b[1] + "</button>";
+      });
+      html += "</div>";
+    }
+    return html;
+  }
+
+  function rangeNote(r) {
+    if (r.from > r.to) return '<p class="muted small">' + fill(T.rangeEmpty, day(D.start)) + "</p>";
+    if (!r.closedDays) return '<p class="muted small">' + fill(T.rangeToday, day(r.from), day(r.to)) + "</p>";
+    var text = fill(T.showing, day(r.from), day(r.to));
+    if (r.lowCoverageDays > 0) text += fill(T.lowCoverage, r.lowCoverageDays, r.closedDays, calc.LOW);
+    return '<p class="muted small">' + text + "</p>";
+  }
+
+  function label(row) { return esc(row.label) + (row.partial ? '<span class="badge">' + T.partial + "</span>" : ""); }
+  function cov(v) { return v === null ? T.dash : '<span class="' + (v < calc.LOW ? "warn" : "") + '">' + pct(v) + "</span>"; }
+
+
+  function shell(id, title, hint, withBy, body) {
+    return "<h2>" + title + '</h2><p class="muted hint">' + hint + '</p><div class="picker">' + picker(id, withBy) + "</div>" +
+      '<div class="notes">' + body.note + "</div>" + body.table;
+  }
+
+  function fleetBody() {
+    var r = calc.groupRows(state.fleet.from, state.fleet.to, state.fleet.by);
+    function tr(row, strong) {
+      var cells = '<td>' + label(row) + '</td><td class="n sep">' + fmt(row.trFleet, 1) +
+        '</td><td class="n">' + fmt(row.trFree, 1) + '</td><td class="n">' + cov(row.trCov) + "</td>";
+      return '<tr class="' + (strong ? "strong" : "") + '">' + cells + "</tr>";
+    }
+    var rows = (r.total ? tr(r.total, true) : "") + r.rows.map(function (x) { return tr(x, false); }).join("");
+    var head = '<thead><tr><th rowspan="2">' + T.hPeriod + '</th><th class="c sep" colspan="3">' + T.hTraficar + "</th></tr>" +
+      '<tr><th class="sep">' + T.hFleet + '</th><th>' + T.hFree + '</th><th>' + T.hCoverage + "</th></tr></thead>";
+    var table = '<div class="table-wrap"><table>' + head + '<tbody>' +
+      rows + "</tbody></table>" + (r.rows.length ? "" : '<div class="empty">' + T.emptyDays + "</div>") + "</div>";
+    return { note: rangeNote(r), table: table };
+  }
+
+  function ordersBody() {
+    var by = state.orders.by, perPeriod = by !== "day";
+    var r = calc.groupRows(state.orders.from, state.orders.to, by);
+    function tr(row, strong) {
+      var cells = '<td>' + label(row) + '</td><td class="n sep">' + (row.trDays ? fmt(row.trOrders, 0) : T.dash) +
+        '</td><td class="n">' + fmt(row.trFleet, 1) + "</td>" + (perPeriod ? '<td class="n">' + fmt(row.trPerCar, 2) + "</td>" : "") +
+        '<td class="n">' + fmt(row.trPerCarDay, 2) + "</td>";
+      return '<tr class="' + (strong ? "strong" : "") + '">' + cells + "</tr>";
+    }
+    var rows = (r.total ? tr(r.total, true) : "") + r.rows.map(function (x) { return tr(x, false); }).join("");
+    var head = '<thead><tr><th rowspan="2">' + T.hPeriod + '</th><th class="c sep" colspan="' + (perPeriod ? 4 : 3) + '">' + T.hTraficar + "</th></tr>" +
+      '<tr><th class="sep">' + T.hOrders + '</th><th>' + T.hFleet + "</th>" + (perPeriod ? "<th>" + T.hPerCar + "</th>" : "") + "<th>" + T.hPerCarDay + "</th></tr></thead>";
+    var table = '<div class="table-wrap"><table style="min-width:520px">' + head + '<tbody>' +
+      rows + "</tbody></table>" + (r.rows.length ? "" : '<div class="empty">' + T.emptyDays + "</div>") + "</div>";
+    return { note: rangeNote(r), table: table };
+  }
+
+  function modelsBody() {
+    var r = calc.models(state.models.from, state.models.to);
+    function tr(m, strong) {
+      return '<tr class="' + (strong ? "strong" : "") + '"><td>' + esc(m.model) + (m.electric ? '<span class="badge">' + T.electric + "</span>" : "") +
+        "</td><td>" + esc(m.kind) + '</td><td class="n">' + fmt(m.cars, 0) + '</td><td class="n">' + fmt(m.orders, 0) + '</td><td class="n">' +
+        (m.share === null ? T.dash : pct(m.share * 100)) + '</td><td class="n">' + fmt(m.perDay, 1) + '</td><td class="n">' + fmt(m.perCarDay, 2) + "</td></tr>";
+    }
+    var body = r.rows.map(function (m) { return tr(m, false); }).join("") + (r.total ? tr(r.total, true) : "");
+    var table = r.rows.length
+      ? '<div class="table-wrap"><table style="min-width:760px"><thead><tr><th>' + T.hModel + '</th><th>' + T.hType + '</th><th>' + T.hCarsInFleet + '</th><th>' + T.hOrdersInPeriod + '</th><th>' + T.hShare + '</th><th>' + T.hOrdersPerDay + '</th><th>' + T.hPerCarDay + '</th></tr></thead><tbody>' + body + "</tbody></table></div>"
+      : '<div class="table-wrap"><div class="empty">' + T.emptyModels + "</div></div>";
+    var basis = r.closedDays ? fill(T.basisClosed, r.closedDays) : T.basisToday;
+    return { note: r.from > r.to ? rangeNote(r) : '<p class="muted small">' + fill(T.showing, day(r.from), day(r.to)) + " " + basis + "</p>", table: table };
+  }
+
+  var CITY_CENTER = {
+    warszawa: [52.2297, 21.0122], trojmiasto: [54.352, 18.6466], krakow: [50.0647, 19.945],
+    poznan: [52.4064, 16.9252], wroclaw: [51.1079, 17.0385]
+  };
+  var heatMap = null;
+
+  function heatCells(st) {
+    var idx = st.mode === "dropoff" ? 1 : 0, out = [];
+    (D.heat || []).forEach(function (cell) {
+      var n = 0, p = 0, d = 0;
+      Object.keys(cell[2]).forEach(function (day) {
+        if (day < st.from || day > st.to) return;
+        p += cell[2][day][0]; d += cell[2][day][1];
+      });
+      n = idx === 1 ? d : p;
+      if (n > 0) out.push({ lat: cell[0], lng: cell[1], n: n, p: p, d: d });
+    });
+    return out;
+  }
+
+  function hexCorners(lat, lng) {
+    var R = D.heat_radius_m || 250, out = [], cosLat = Math.cos(lat * Math.PI / 180);
+    for (var i = 0; i < 6; i++) {
+      var a = Math.PI / 180 * 60 * i;
+      out.push([lat + R * Math.sin(a) / 110540, lng + R * Math.cos(a) / (111320 * cosLat)]);
+    }
+    return out;
+  }
+
+  function drawHeat() {
+    if (heatMap) { heatMap.remove(); heatMap = null; }
+    var el = document.getElementById("heat-map");
+    if (!el || typeof L === "undefined") return;
+    var st = state.heat, cells = heatCells(st), center = CITY_CENTER[CITY] || CITY_CENTER.warszawa;
+    heatMap = L.map(el, { scrollWheelZoom: false }).setView(center, 12);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19, attribution: "&copy; OpenStreetMap"
+    }).addTo(heatMap);
+    if (!cells.length) return;
+    function heatColor(t) {
+      var r, g, b;
+      if (t <= 0.5) {
+        var k = t * 2;
+        r = Math.round(34 + (234 - 34) * k);
+        g = Math.round(197 + (179 - 197) * k);
+        b = Math.round(94 + (8 - 94) * k);
+      } else {
+        var k = (t - 0.5) * 2;
+        r = Math.round(234 + (239 - 234) * k);
+        g = Math.round(179 + (68 - 179) * k);
+        b = Math.round(8 + (68 - 8) * k);
+      }
+      return "rgb(" + r + "," + g + "," + b + ")";
+    }
+    var max = cells.reduce(function (m, c) { return Math.max(m, c.n); }, 0);
+    var modeLabel = st.mode === "dropoff" ? T.heatDropoff : T.heatPickup;
+    var baseR = D.heat_radius_m || 250;
+    cells.slice().sort(function (a, b) { return a.n - b.n; }).forEach(function (c) {
+      var t = max > 0 ? Math.sqrt(c.n / max) : 0;
+      var color = heatColor(t);
+      var radius = Math.round(baseR * (0.28 + 1.22 * t));
+      L.circle([c.lat, c.lng], {
+        radius: radius, color: color, weight: 2, opacity: 0.9, fillColor: color, fillOpacity: 0.25
+      }).bindTooltip(
+        esc(modeLabel) + ": " + c.n
+      ).addTo(heatMap);
+    });
+    heatMap.fitBounds(L.latLngBounds(cells.map(function (c) { return [c.lat, c.lng]; })), { padding: [24, 24], maxZoom: 14 });
+  }
+
+  function heatBody() {
+    var st = state.heat, cells = heatCells(st);
+    var total = cells.reduce(function (s, c) { return s + c.n; }, 0);
+    var toggles = '<div class="row"><span class="small muted" style="align-self:center;margin-right:4px">' + T.heatShow + "</span>" +
+      [["pickup", T.heatPickup], ["dropoff", T.heatDropoff]].map(function (m) {
+        return '<button class="chip' + (st.mode === m[0] ? " on" : "") + '" data-scope="heat" data-heatmode="' + m[0] + '">' + m[1] + "</button>";
+      }).join("") + "</div>";
+    var sumTpl = st.mode === "dropoff" ? T.heatSummaryDropoff : T.heatSummaryPickup;
+    var summary = '<p class="muted small">' + fill(sumTpl, fmt(total, 0), fmt(cells.length, 0), D.heat_radius_m || 250) + "</p>";
+    var legend = '<div class="heat-legend"><span>' + T.heatLegendLow + '</span><span class="heat-bar"></span><span>' + T.heatLegendHigh + "</span><span>· " + T.heatLegend + "</span></div>";
+    var map = '<div id="heat-map" class="heat-map"></div>' + (cells.length ? "" : '<div class="empty">' + T.heatEmpty + "</div>");
+    var hint = '<p class="muted small">' + fill(T.heatHint, D.heat_radius_m || 250) + "</p>";
+    var range = '<p class="muted small">' + fill(T.showing, day(st.from), day(st.to)) + "</p>";
+    return { note: toggles + hint + range + summary + legend, table: map };
+  }
+
+  var BODIES = { fleet: fleetBody, orders: ordersBody, models: modelsBody, heat: heatBody };
+
+  function renderSection(id) {
+    if (id === "heat" && heatMap) { heatMap.remove(); heatMap = null; }
+    document.getElementById(id).innerHTML = shell(id, T.sectionTitles[id], T.sectionHints[id] || "", WITH_BY[id], BODIES[id]());
+    if (id === "heat") drawHeat();
+  }
+  function renderHeader() {
+    var title = T.h1City[CITY] || T.h1City.warszawa;
+    document.title = title + ": " + T.titleSuffix;
+    document.getElementById("h1").textContent = title;
+  }
+  function renderAll() {
+    renderHeader();
+    document.getElementById("cities").innerHTML = cityButtons();
+    document.getElementById("global").innerHTML = picker("global", true);
+    SECTIONS.forEach(renderSection);
+    renderMeta();
+  }
+
+  function apply(scope, patch) {
+    var targets = scope === "global" ? ["global"].concat(SECTIONS) : [scope];
+    targets.forEach(function (t) { Object.keys(patch).forEach(function (k) { state[t][k] = patch[k]; }); });
+    if (scope === "global") renderAll(); else renderSection(scope);
+  }
+
+  document.addEventListener("click", function (e) {
+    var cityBtn = e.target.closest("[data-city]");
+    if (cityBtn) {
+      useCity(cityBtn.dataset.city);
+      resetState();
+      renderAll();
+      return;
+    }
+    var el = e.target.closest("button.chip");
+    if (!el) return;
+    var scope = el.dataset.scope;
+    if (el.dataset.preset) {
+      var p = presets.filter(function (x) { return x.id === el.dataset.preset; })[0];
+      apply(scope, { preset: p.id, from: p.from, to: p.to });
+    } else if (el.dataset.by) {
+      apply(scope, { by: el.dataset.by });
+    } else if (el.dataset.heatmode) {
+      apply(scope, { mode: el.dataset.heatmode });
+    }
+  });
+  document.addEventListener("change", function (e) {
+    var el = e.target;
+    if (!el.dataset || !el.dataset.edge || !el.value) return;
+    var st = state[el.dataset.scope], from = st.from, to = st.to;
+    if (el.dataset.edge === "from") from = el.value; else to = el.value;
+    if (from > to) { var tmp = from; from = to; to = tmp; }
+    var match = presets.filter(function (x) { return x.from === from && x.to === to; })[0];
+    apply(el.dataset.scope, { preset: match ? match.id : null, from: from, to: to });
+  });
+
+  function clock(iso) { return iso ? new Date(iso).toLocaleTimeString(LOC, { timeZone: "Europe/Warsaw", hour: "2-digit", minute: "2-digit" }) : T.dash; }
+  function stamp(iso) { return new Date(iso).toLocaleString(LOC, { timeZone: "Europe/Warsaw", dateStyle: "medium", timeStyle: "short" }); }
+
+  function renderMeta() {
+    var generated = stamp(D.generated_at);
+    var countFrom = D.count_from ? stamp(D.count_from) : null;
+    var countText = countFrom ? fill(T.metaCountFromTr, countFrom) : T.metaNoCountFrom;
+    document.getElementById("meta").textContent = fill(T.metaGenerated, generated) + countText +
+      fill(T.metaToday, clock(D.traficar_until)) + T.metaTail;
+  }
+
+  setTimeout(function () { location.reload(); }, 5 * 60 * 1000);
+
+  document.documentElement.lang = LANG;
+  var sw = document.getElementById("switch");
+  sw.textContent = T.switchLabel;
+  sw.href = LANG === "en" ? "../" : "en/";
+  renderAll();
+})();
+</script>
+</body>
+</html>
