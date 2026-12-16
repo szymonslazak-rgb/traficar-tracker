@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:45:14Z",
+ "generated_at": "2026-12-16T20:55:14Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -230,7 +230,7 @@
     "RENAULT Express": 1
    },
    "avg_available": 40.0,
-   "reads": 1291,
+   "reads": 1301,
    "coverage_pct": 98.9
   }
  ],
