@@ -15,12 +15,6 @@ jobs:
         with:
           ref: main
 
-      - uses: actions/checkout@v4
-        with:
-          repository: szymonslazak-rgb/traficar-dane
-          token: ${{ secrets.DATA_REPO_TOKEN }}
-          path: _data
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -36,4 +30,5 @@ jobs:
       - name: Build the page
         env:
           PAGE_PASSWORD: ${{ secrets.PAGE_PASSWORD }}
+          DATA_ROOT: data
         run: python refresh_page.py
