@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:54:36Z",
+ "generated_at": "2026-12-16T11:04:36Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -242,10 +242,10 @@
   },
   {
    "day": "2026-12-15",
-   "trips": 1044,
+   "trips": 1045,
    "reservations": 152,
    "trips_by_model": {
-    "RENAULT Clio V": 518,
+    "RENAULT Clio V": 519,
     "DACIA Sandero": 278,
     "RENAULT Arkana": 163,
     "RENAULT Master": 43,
@@ -259,39 +259,39 @@
   },
   {
    "day": "2026-12-16",
-   "trips": 248,
+   "trips": 254,
    "reservations": 32,
    "trips_by_model": {
-    "RENAULT Clio V": 129,
-    "DACIA Sandero": 67,
-    "RENAULT Arkana": 37,
-    "RENAULT Master": 13,
+    "RENAULT Clio V": 130,
+    "DACIA Sandero": 70,
+    "RENAULT Arkana": 38,
+    "RENAULT Master": 14,
     "DACIA Dokker": 2
    },
-   "avg_available": 337.0,
-   "reads": 700,
-   "coverage_pct": 98.0
+   "avg_available": 336.4,
+   "reads": 710,
+   "coverage_pct": 98.1
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 248.0,
-   "avg_available": 337.0,
+   "avg_trips_per_day": 254.0,
+   "avg_available": 336.4,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 129.0,
-    "DACIA Sandero": 67.0,
-    "RENAULT Arkana": 37.0,
-    "RENAULT Master": 13.0,
+    "RENAULT Clio V": 130.0,
+    "DACIA Sandero": 70.0,
+    "RENAULT Arkana": 38.0,
+    "RENAULT Master": 14.0,
     "DACIA Dokker": 2.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1120.3,
+   "avg_trips_per_day": 1120.4,
    "avg_available": 323.9,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 533.7,
+    "RENAULT Clio V": 533.9,
     "DACIA Sandero": 293.1,
     "RENAULT Arkana": 183.9,
     "RENAULT Master": 63.0,
@@ -302,10 +302,10 @@
   },
   "miesiac": {
    "days": 15,
-   "avg_trips_per_day": 1085.0,
+   "avg_trips_per_day": 1085.1,
    "avg_available": 338.4,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 498.7,
+    "RENAULT Clio V": 498.8,
     "DACIA Sandero": 291.2,
     "RENAULT Arkana": 190.5,
     "RENAULT Master": 60.2,
