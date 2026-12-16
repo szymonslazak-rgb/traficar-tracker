@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:15:14Z",
+ "generated_at": "2026-12-16T23:25:14Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -372,13 +372,13 @@
   },
   {
    "day": "2026-12-16",
-   "trips": 541,
+   "trips": 547,
    "reservations": 100,
    "trips_by_model": {
-    "RENAULT Clio V": 223,
-    "RENAULT Arkana": 160,
-    "DACIA Sandero": 74,
-    "RENAULT Master": 51,
+    "RENAULT Clio V": 225,
+    "RENAULT Arkana": 162,
+    "DACIA Sandero": 75,
+    "RENAULT Master": 52,
     "DACIA Dokker": 23,
     "RENAULT Kangoo": 7,
     "RENAULT Express": 3
@@ -389,30 +389,34 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 0,
-   "reservations": 0,
-   "trips_by_model": {},
-   "avg_available": 267.2,
-   "reads": 16,
+   "trips": 1,
+   "reservations": 1,
+   "trips_by_model": {
+    "RENAULT Arkana": 1
+   },
+   "avg_available": 268.0,
+   "reads": 26,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 0.0,
-   "avg_available": 267.2,
-   "avg_trips_per_day_by_model": {}
+   "avg_trips_per_day": 1.0,
+   "avg_available": 268.0,
+   "avg_trips_per_day_by_model": {
+    "RENAULT Arkana": 1.0
+   }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 629.1,
+   "avg_trips_per_day": 630.0,
    "avg_available": 278.1,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 252.7,
-    "RENAULT Arkana": 193.3,
-    "DACIA Sandero": 89.7,
-    "RENAULT Master": 54.6,
+    "RENAULT Clio V": 253.0,
+    "RENAULT Arkana": 193.6,
+    "DACIA Sandero": 89.9,
+    "RENAULT Master": 54.7,
     "DACIA Dokker": 28.1,
     "RENAULT Kangoo": 8.9,
     "RENAULT Express": 1.9
@@ -420,11 +424,11 @@
   },
   "miesiac": {
    "days": 23,
-   "avg_trips_per_day": 628.7,
+   "avg_trips_per_day": 628.9,
    "avg_available": 365.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 253.1,
-    "RENAULT Arkana": 203.3,
+    "RENAULT Clio V": 253.2,
+    "RENAULT Arkana": 203.4,
     "DACIA Sandero": 78.6,
     "RENAULT Master": 54.1,
     "DACIA Dokker": 29.3,
