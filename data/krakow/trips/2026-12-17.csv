@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+79602,WH4689C,RENAULT Clio V,2026-12-16T23:03:14Z,2026-12-16T23:26:14Z,23.0,1.99,85.0,82.0,288,466,przejazd,,50.010041,19.948117,50.013685,19.920906
