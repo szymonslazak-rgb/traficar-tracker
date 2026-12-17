@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:00:32Z",
+ "generated_at": "2026-12-17T07:10:32Z",
  "zone": "Kraków",
  "days": [
   {
@@ -207,10 +207,10 @@
   },
   {
    "day": "2026-12-15",
-   "trips": 449,
+   "trips": 450,
    "reservations": 74,
    "trips_by_model": {
-    "RENAULT Clio V": 220,
+    "RENAULT Clio V": 221,
     "DACIA Sandero": 97,
     "RENAULT Arkana": 47,
     "RENAULT Master": 43,
@@ -224,10 +224,10 @@
   },
   {
    "day": "2026-12-16",
-   "trips": 388,
+   "trips": 389,
    "reservations": 56,
    "trips_by_model": {
-    "RENAULT Clio V": 190,
+    "RENAULT Clio V": 191,
     "DACIA Sandero": 95,
     "RENAULT Master": 41,
     "RENAULT Arkana": 26,
@@ -241,35 +241,35 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 31,
-   "reservations": 4,
+   "trips": 34,
+   "reservations": 5,
    "trips_by_model": {
-    "RENAULT Clio V": 22,
+    "RENAULT Clio V": 25,
     "DACIA Sandero": 6,
     "RENAULT Arkana": 3
    },
-   "avg_available": 172.6,
-   "reads": 481,
+   "avg_available": 172.1,
+   "reads": 491,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 31.0,
-   "avg_available": 172.6,
+   "avg_trips_per_day": 34.0,
+   "avg_available": 172.1,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 22.0,
+    "RENAULT Clio V": 25.0,
     "DACIA Sandero": 6.0,
     "RENAULT Arkana": 3.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 525.3,
+   "avg_trips_per_day": 525.6,
    "avg_available": 187.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 252.6,
+    "RENAULT Clio V": 252.9,
     "DACIA Sandero": 108.6,
     "RENAULT Arkana": 67.1,
     "RENAULT Master": 49.3,
@@ -280,10 +280,10 @@
   },
   "miesiac": {
    "days": 14,
-   "avg_trips_per_day": 503.9,
+   "avg_trips_per_day": 504.1,
    "avg_available": 204.9,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 234.6,
+    "RENAULT Clio V": 234.8,
     "DACIA Sandero": 105.6,
     "RENAULT Arkana": 73.5,
     "RENAULT Master": 45.1,
