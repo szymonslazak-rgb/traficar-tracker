@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:26:34Z",
+ "generated_at": "2026-12-17T21:36:34Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -355,10 +355,10 @@
   },
   {
    "day": "2026-12-15",
-   "trips": 559,
+   "trips": 560,
    "reservations": 75,
    "trips_by_model": {
-    "RENAULT Clio V": 224,
+    "RENAULT Clio V": 225,
     "RENAULT Arkana": 164,
     "DACIA Sandero": 83,
     "RENAULT Master": 52,
@@ -389,43 +389,43 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 512,
-   "reservations": 97,
+   "trips": 516,
+   "reservations": 99,
    "trips_by_model": {
-    "RENAULT Clio V": 214,
-    "RENAULT Arkana": 150,
-    "DACIA Sandero": 76,
+    "RENAULT Clio V": 215,
+    "RENAULT Arkana": 151,
+    "DACIA Sandero": 77,
     "RENAULT Master": 41,
-    "DACIA Dokker": 22,
+    "DACIA Dokker": 23,
     "RENAULT Kangoo": 7,
     "RENAULT Express": 2
    },
    "avg_available": 250.7,
-   "reads": 1344,
+   "reads": 1354,
    "coverage_pct": 99.9
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 512.0,
+   "avg_trips_per_day": 516.0,
    "avg_available": 250.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 214.0,
-    "RENAULT Arkana": 150.0,
-    "DACIA Sandero": 76.0,
+    "RENAULT Clio V": 215.0,
+    "RENAULT Arkana": 151.0,
+    "DACIA Sandero": 77.0,
     "RENAULT Master": 41.0,
-    "DACIA Dokker": 22.0,
+    "DACIA Dokker": 23.0,
     "RENAULT Kangoo": 7.0,
     "RENAULT Express": 2.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 640.7,
+   "avg_trips_per_day": 640.9,
    "avg_available": 278.1,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 257.6,
+    "RENAULT Clio V": 257.7,
     "RENAULT Arkana": 196.3,
     "DACIA Sandero": 91.6,
     "RENAULT Master": 55.4,
@@ -439,7 +439,7 @@
    "avg_trips_per_day": 632.2,
    "avg_available": 365.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 254.6,
+    "RENAULT Clio V": 254.7,
     "RENAULT Arkana": 204.3,
     "DACIA Sandero": 79.1,
     "RENAULT Master": 54.3,
