@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+80098,WY946XU,RENAULT Clio V,2026-12-17T23:04:34Z,2026-12-17T23:26:34Z,22.0,7.85,68.0,66.0,232,373,przejazd,,54.60336,18.349885,54.605061,18.228025
