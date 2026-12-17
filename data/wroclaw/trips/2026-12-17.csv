@@ -1,2 +1,3 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 68836,KK08945,DACIA Sandero,2026-12-16T23:26:14Z,2026-12-16T23:36:14Z,10.0,2.36,61.0,61.0,248,387,przejazd,,51.104886,17.011337,51.095105,16.981384
+73916,KK17649,RENAULT Clio V,2026-12-17T00:28:14Z,2026-12-17T00:33:14Z,5.0,0.02,62.0,62.0,208,346,rezerwacja,,51.092848,17.040617,51.092766,17.040396
