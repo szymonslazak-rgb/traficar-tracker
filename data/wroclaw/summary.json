@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:00:32Z",
+ "generated_at": "2026-12-17T03:10:32Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -243,7 +243,7 @@
     "RENAULT Arkana": 1
    },
    "avg_available": 54.9,
-   "reads": 241,
+   "reads": 251,
    "coverage_pct": 100.0
   }
  ],
