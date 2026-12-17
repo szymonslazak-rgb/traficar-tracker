@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:01:11Z",
+ "generated_at": "2026-12-17T16:11:11Z",
  "zone": "Poznań",
  "days": [
   {
@@ -238,8 +238,8 @@
     "DACIA Dokker": 7,
     "RENAULT Kangoo": 1
    },
-   "avg_available": 27.3,
-   "reads": 1019,
+   "avg_available": 27.2,
+   "reads": 1029,
    "coverage_pct": 99.8
   }
  ],
@@ -247,7 +247,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 75.0,
-   "avg_available": 27.3,
+   "avg_available": 27.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 25.0,
     "DACIA Sandero": 21.0,
