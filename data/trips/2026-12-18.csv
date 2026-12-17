@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+66785,KK55295,DACIA Sandero,2026-12-17T23:26:34Z,2026-12-17T23:54:34Z,28.0,7.74,46.0,44.0,184,275,przejazd,,52.231474,20.957862,52.165621,20.994682
