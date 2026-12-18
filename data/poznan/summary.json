@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:11:51Z",
+ "generated_at": "2026-12-18T02:21:51Z",
  "zone": "Poznań",
  "days": [
   {
@@ -249,8 +249,8 @@
    "trips_by_model": {
     "RENAULT Clio V": 1
    },
-   "avg_available": 32.6,
-   "reads": 192,
+   "avg_available": 32.7,
+   "reads": 202,
    "coverage_pct": 100.0
   }
  ],
@@ -258,7 +258,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 1.0,
-   "avg_available": 32.6,
+   "avg_available": 32.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 1.0
    }
