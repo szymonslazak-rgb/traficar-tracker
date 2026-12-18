@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:52:52Z",
+ "generated_at": "2026-12-18T14:02:52Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -208,10 +208,10 @@
   },
   {
    "day": "2026-12-13",
-   "trips": 1120,
+   "trips": 1121,
    "reservations": 281,
    "trips_by_model": {
-    "RENAULT Clio V": 526,
+    "RENAULT Clio V": 527,
     "DACIA Sandero": 291,
     "RENAULT Arkana": 182,
     "RENAULT Master": 70,
@@ -293,31 +293,31 @@
   },
   {
    "day": "2026-12-18",
-   "trips": 480,
-   "reservations": 83,
+   "trips": 490,
+   "reservations": 84,
    "trips_by_model": {
-    "RENAULT Clio V": 215,
-    "DACIA Sandero": 124,
-    "RENAULT Arkana": 100,
+    "RENAULT Clio V": 217,
+    "DACIA Sandero": 128,
+    "RENAULT Arkana": 104,
     "RENAULT Master": 27,
     "DACIA Dokker": 7,
     "RENAULT Kangoo": 4,
     "RENAULT Express": 3
    },
-   "avg_available": 307.5,
-   "reads": 888,
+   "avg_available": 306.7,
+   "reads": 898,
    "coverage_pct": 99.6
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 480.0,
-   "avg_available": 307.5,
+   "avg_trips_per_day": 490.0,
+   "avg_available": 306.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 215.0,
-    "DACIA Sandero": 124.0,
-    "RENAULT Arkana": 100.0,
+    "RENAULT Clio V": 217.0,
+    "DACIA Sandero": 128.0,
+    "RENAULT Arkana": 104.0,
     "RENAULT Master": 27.0,
     "DACIA Dokker": 7.0,
     "RENAULT Kangoo": 4.0,
@@ -326,10 +326,10 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1117.6,
+   "avg_trips_per_day": 1117.7,
    "avg_available": 316.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 527.7,
+    "RENAULT Clio V": 527.9,
     "DACIA Sandero": 291.6,
     "RENAULT Arkana": 192.4,
     "RENAULT Master": 64.4,
@@ -343,7 +343,7 @@
    "avg_trips_per_day": 1085.5,
    "avg_available": 334.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 500.4,
+    "RENAULT Clio V": 500.5,
     "DACIA Sandero": 288.2,
     "RENAULT Arkana": 193.2,
     "RENAULT Master": 61.1,
