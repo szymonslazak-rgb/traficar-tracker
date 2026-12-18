@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:27:09Z",
+ "generated_at": "2026-12-18T11:37:09Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -276,10 +276,10 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 1056,
+   "trips": 1057,
    "reservations": 161,
    "trips_by_model": {
-    "RENAULT Clio V": 492,
+    "RENAULT Clio V": 493,
     "DACIA Sandero": 255,
     "RENAULT Arkana": 224,
     "RENAULT Master": 60,
@@ -293,31 +293,31 @@
   },
   {
    "day": "2026-12-18",
-   "trips": 305,
-   "reservations": 57,
+   "trips": 313,
+   "reservations": 60,
    "trips_by_model": {
-    "RENAULT Clio V": 144,
-    "DACIA Sandero": 80,
-    "RENAULT Arkana": 60,
+    "RENAULT Clio V": 146,
+    "DACIA Sandero": 82,
+    "RENAULT Arkana": 64,
     "RENAULT Master": 15,
     "DACIA Dokker": 4,
     "RENAULT Express": 1,
     "RENAULT Kangoo": 1
    },
-   "avg_available": 321.2,
-   "reads": 745,
+   "avg_available": 320.0,
+   "reads": 755,
    "coverage_pct": 99.7
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 305.0,
-   "avg_available": 321.2,
+   "avg_trips_per_day": 313.0,
+   "avg_available": 320.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 144.0,
-    "DACIA Sandero": 80.0,
-    "RENAULT Arkana": 60.0,
+    "RENAULT Clio V": 146.0,
+    "DACIA Sandero": 82.0,
+    "RENAULT Arkana": 64.0,
     "RENAULT Master": 15.0,
     "DACIA Dokker": 4.0,
     "RENAULT Express": 1.0,
@@ -326,10 +326,10 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1115.9,
+   "avg_trips_per_day": 1116.0,
    "avg_available": 316.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 526.6,
+    "RENAULT Clio V": 526.7,
     "DACIA Sandero": 291.6,
     "RENAULT Arkana": 192.0,
     "RENAULT Master": 64.4,
@@ -343,7 +343,7 @@
    "avg_trips_per_day": 1084.8,
    "avg_available": 334.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 499.9,
+    "RENAULT Clio V": 500.0,
     "DACIA Sandero": 288.2,
     "RENAULT Arkana": 193.0,
     "RENAULT Master": 61.1,
