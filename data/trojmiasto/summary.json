@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:57:09Z",
+ "generated_at": "2026-12-18T12:07:09Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -276,12 +276,12 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 1058,
+   "trips": 1059,
    "reservations": 161,
    "trips_by_model": {
     "RENAULT Clio V": 494,
     "DACIA Sandero": 255,
-    "RENAULT Arkana": 224,
+    "RENAULT Arkana": 225,
     "RENAULT Master": 60,
     "DACIA Dokker": 12,
     "RENAULT Kangoo": 10,
@@ -293,32 +293,32 @@
   },
   {
    "day": "2026-12-18",
-   "trips": 345,
-   "reservations": 62,
+   "trips": 354,
+   "reservations": 63,
    "trips_by_model": {
-    "RENAULT Clio V": 164,
-    "DACIA Sandero": 90,
-    "RENAULT Arkana": 69,
-    "RENAULT Master": 15,
+    "RENAULT Clio V": 169,
+    "DACIA Sandero": 92,
+    "RENAULT Arkana": 70,
+    "RENAULT Master": 16,
     "DACIA Dokker": 5,
     "RENAULT Express": 1,
     "RENAULT Kangoo": 1
    },
-   "avg_available": 317.8,
-   "reads": 775,
+   "avg_available": 316.8,
+   "reads": 785,
    "coverage_pct": 99.7
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 345.0,
-   "avg_available": 317.8,
+   "avg_trips_per_day": 354.0,
+   "avg_available": 316.8,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 164.0,
-    "DACIA Sandero": 90.0,
-    "RENAULT Arkana": 69.0,
-    "RENAULT Master": 15.0,
+    "RENAULT Clio V": 169.0,
+    "DACIA Sandero": 92.0,
+    "RENAULT Arkana": 70.0,
+    "RENAULT Master": 16.0,
     "DACIA Dokker": 5.0,
     "RENAULT Express": 1.0,
     "RENAULT Kangoo": 1.0
@@ -326,12 +326,12 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1116.1,
+   "avg_trips_per_day": 1116.3,
    "avg_available": 316.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 526.9,
     "DACIA Sandero": 291.6,
-    "RENAULT Arkana": 192.0,
+    "RENAULT Arkana": 192.1,
     "RENAULT Master": 64.4,
     "DACIA Dokker": 22.0,
     "RENAULT Kangoo": 13.4,
@@ -345,7 +345,7 @@
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 500.1,
     "DACIA Sandero": 288.2,
-    "RENAULT Arkana": 193.0,
+    "RENAULT Arkana": 193.1,
     "RENAULT Master": 61.1,
     "DACIA Dokker": 23.8,
     "RENAULT Kangoo": 12.1,
