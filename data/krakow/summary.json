@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:57:09Z",
+ "generated_at": "2026-12-18T09:07:09Z",
  "zone": "Kraków",
  "days": [
   {
@@ -241,7 +241,7 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 400,
+   "trips": 401,
    "reservations": 69,
    "trips_by_model": {
     "RENAULT Clio V": 214,
@@ -249,7 +249,7 @@
     "RENAULT Master": 55,
     "RENAULT Kangoo": 18,
     "DACIA Dokker": 17,
-    "RENAULT Arkana": 15,
+    "RENAULT Arkana": 16,
     "RENAULT Express": 6
    },
    "avg_available": 140.6,
@@ -258,27 +258,27 @@
   },
   {
    "day": "2026-12-18",
-   "trips": 58,
+   "trips": 63,
    "reservations": 16,
    "trips_by_model": {
-    "RENAULT Clio V": 33,
+    "RENAULT Clio V": 38,
     "DACIA Sandero": 19,
     "RENAULT Kangoo": 3,
     "RENAULT Master": 2,
     "DACIA Dokker": 1
    },
-   "avg_available": 143.8,
-   "reads": 595,
+   "avg_available": 143.1,
+   "reads": 605,
    "coverage_pct": 99.7
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 58.0,
-   "avg_available": 143.8,
+   "avg_trips_per_day": 63.0,
+   "avg_available": 143.1,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 33.0,
+    "RENAULT Clio V": 38.0,
     "DACIA Sandero": 19.0,
     "RENAULT Kangoo": 3.0,
     "RENAULT Master": 2.0,
@@ -287,12 +287,12 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 508.3,
+   "avg_trips_per_day": 508.4,
    "avg_available": 175.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 247.1,
     "DACIA Sandero": 103.3,
-    "RENAULT Arkana": 59.4,
+    "RENAULT Arkana": 59.6,
     "RENAULT Master": 51.4,
     "DACIA Dokker": 24.3,
     "RENAULT Kangoo": 16.0,
@@ -301,12 +301,12 @@
   },
   "miesiac": {
    "days": 15,
-   "avg_trips_per_day": 499.1,
+   "avg_trips_per_day": 499.2,
    "avg_available": 200.6,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 234.5,
     "DACIA Sandero": 103.9,
-    "RENAULT Arkana": 69.9,
+    "RENAULT Arkana": 70.0,
     "RENAULT Master": 46.0,
     "DACIA Dokker": 22.9,
     "RENAULT Kangoo": 15.7,
