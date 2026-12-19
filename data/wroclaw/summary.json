@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:24:35Z",
+ "generated_at": "2026-12-19T15:34:35Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -219,13 +219,13 @@
   },
   {
    "day": "2026-12-16",
-   "trips": 138,
+   "trips": 139,
    "reservations": 22,
    "trips_by_model": {
     "RENAULT Clio V": 59,
     "RENAULT Arkana": 51,
     "RENAULT Master": 12,
-    "DACIA Sandero": 10,
+    "DACIA Sandero": 11,
     "DACIA Dokker": 5,
     "RENAULT Express": 1
    },
@@ -251,10 +251,10 @@
   },
   {
    "day": "2026-12-18",
-   "trips": 122,
+   "trips": 123,
    "reservations": 20,
    "trips_by_model": {
-    "RENAULT Clio V": 48,
+    "RENAULT Clio V": 49,
     "RENAULT Arkana": 39,
     "DACIA Sandero": 15,
     "DACIA Dokker": 13,
@@ -275,8 +275,8 @@
     "DACIA Sandero": 3,
     "RENAULT Master": 2
    },
-   "avg_available": 30.4,
-   "reads": 984,
+   "avg_available": 30.3,
+   "reads": 994,
    "coverage_pct": 100.0
   }
  ],
@@ -284,7 +284,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 57.0,
-   "avg_available": 30.4,
+   "avg_available": 30.3,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 29.0,
     "RENAULT Arkana": 16.0,
@@ -295,13 +295,13 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 144.4,
+   "avg_trips_per_day": 144.7,
    "avg_available": 46.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 62.9,
+    "RENAULT Clio V": 63.0,
     "RENAULT Arkana": 52.7,
     "RENAULT Master": 10.1,
-    "DACIA Sandero": 8.6,
+    "DACIA Sandero": 8.7,
     "DACIA Dokker": 8.0,
     "RENAULT Express": 1.1,
     "RENAULT Kangoo": 1.0
@@ -309,13 +309,13 @@
   },
   "miesiac": {
    "days": 16,
-   "avg_trips_per_day": 145.1,
+   "avg_trips_per_day": 145.2,
    "avg_available": 59.6,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 64.2,
+    "RENAULT Clio V": 64.3,
     "RENAULT Arkana": 51.1,
     "RENAULT Master": 10.1,
-    "DACIA Sandero": 9.2,
+    "DACIA Sandero": 9.3,
     "DACIA Dokker": 7.0,
     "RENAULT Kangoo": 2.4,
     "RENAULT Express": 1.1
