@@ -1,2 +1,3 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 83532,WND2767E,RENAULT Arkana,2026-12-19T23:08:39Z,2026-12-19T23:30:39Z,22.0,4.99,80.0,80.0,320,571,przejazd,,52.235262,21.020787,52.203617,20.968915
+74015,KK17934,RENAULT Clio V,2026-12-19T23:13:39Z,2026-12-19T23:43:39Z,30.0,11.27,96.0,94.0,328,533,przejazd,,52.276485,21.083252,52.183622,21.016888

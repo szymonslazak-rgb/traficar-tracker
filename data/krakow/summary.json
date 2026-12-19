@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:35:39Z",
+ "generated_at": "2026-12-19T23:45:39Z",
  "zone": "Kraków",
  "days": [
   {
@@ -295,8 +295,8 @@
    "trips": 0,
    "reservations": 0,
    "trips_by_model": {},
-   "avg_available": 134.5,
-   "reads": 35,
+   "avg_available": 134.6,
+   "reads": 45,
    "coverage_pct": 100.0
   }
  ],
@@ -304,7 +304,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 0.0,
-   "avg_available": 134.5,
+   "avg_available": 134.6,
    "avg_trips_per_day_by_model": {}
   },
   "tydzien": {
