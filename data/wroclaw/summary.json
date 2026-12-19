@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:33:32Z",
+ "generated_at": "2026-12-19T00:43:32Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -271,8 +271,8 @@
    "trips_by_model": {
     "RENAULT Arkana": 2
    },
-   "avg_available": 36.8,
-   "reads": 94,
+   "avg_available": 36.9,
+   "reads": 104,
    "coverage_pct": 100.0
   }
  ],
@@ -280,7 +280,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 2.0,
-   "avg_available": 36.8,
+   "avg_available": 36.9,
    "avg_trips_per_day_by_model": {
     "RENAULT Arkana": 2.0
    }
