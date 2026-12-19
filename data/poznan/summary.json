@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:34:35Z",
+ "generated_at": "2026-12-19T15:44:35Z",
  "zone": "Poznań",
  "days": [
   {
@@ -180,11 +180,11 @@
   },
   {
    "day": "2026-12-14",
-   "trips": 203,
+   "trips": 204,
    "reservations": 55,
    "trips_by_model": {
     "RENAULT Clio V": 77,
-    "DACIA Sandero": 60,
+    "DACIA Sandero": 61,
     "RENAULT Arkana": 35,
     "RENAULT Master": 15,
     "DACIA Dokker": 9,
@@ -260,30 +260,30 @@
   },
   {
    "day": "2026-12-19",
-   "trips": 82,
+   "trips": 84,
    "reservations": 26,
    "trips_by_model": {
     "RENAULT Clio V": 29,
-    "DACIA Sandero": 21,
-    "RENAULT Master": 17,
+    "DACIA Sandero": 22,
+    "RENAULT Master": 18,
     "DACIA Dokker": 8,
     "RENAULT Arkana": 4,
     "RENAULT Kangoo": 3
    },
-   "avg_available": 23.6,
-   "reads": 994,
+   "avg_available": 23.5,
+   "reads": 1004,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 82.0,
-   "avg_available": 23.6,
+   "avg_trips_per_day": 84.0,
+   "avg_available": 23.5,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 29.0,
-    "DACIA Sandero": 21.0,
-    "RENAULT Master": 17.0,
+    "DACIA Sandero": 22.0,
+    "RENAULT Master": 18.0,
     "DACIA Dokker": 8.0,
     "RENAULT Arkana": 4.0,
     "RENAULT Kangoo": 3.0
@@ -291,11 +291,11 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 186.4,
+   "avg_trips_per_day": 186.6,
    "avg_available": 38.5,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 62.4,
-    "DACIA Sandero": 55.1,
+    "DACIA Sandero": 55.3,
     "RENAULT Arkana": 29.4,
     "RENAULT Master": 25.3,
     "DACIA Dokker": 9.3,
@@ -304,11 +304,11 @@
   },
   "miesiac": {
    "days": 16,
-   "avg_trips_per_day": 207.3,
+   "avg_trips_per_day": 207.4,
    "avg_available": 56.9,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 72.0,
-    "DACIA Sandero": 56.2,
+    "DACIA Sandero": 56.3,
     "RENAULT Arkana": 41.8,
     "RENAULT Master": 23.2,
     "DACIA Dokker": 8.9,
