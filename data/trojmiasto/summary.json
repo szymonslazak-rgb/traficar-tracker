@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:58:55Z",
+ "generated_at": "2026-12-19T11:08:55Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -276,14 +276,14 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 1084,
+   "trips": 1085,
    "reservations": 161,
    "trips_by_model": {
     "RENAULT Clio V": 504,
     "DACIA Sandero": 264,
     "RENAULT Arkana": 229,
     "RENAULT Master": 60,
-    "DACIA Dokker": 13,
+    "DACIA Dokker": 14,
     "RENAULT Kangoo": 11,
     "RENAULT Express": 3
    },
@@ -310,30 +310,30 @@
   },
   {
    "day": "2026-12-19",
-   "trips": 264,
-   "reservations": 65,
+   "trips": 269,
+   "reservations": 66,
    "trips_by_model": {
-    "RENAULT Clio V": 136,
-    "DACIA Sandero": 65,
+    "RENAULT Clio V": 140,
+    "DACIA Sandero": 66,
     "RENAULT Arkana": 43,
     "RENAULT Master": 13,
     "DACIA Dokker": 3,
     "RENAULT Kangoo": 2,
     "RENAULT Express": 2
    },
-   "avg_available": 314.2,
-   "reads": 719,
+   "avg_available": 312.4,
+   "reads": 729,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 264.0,
-   "avg_available": 314.2,
+   "avg_trips_per_day": 269.0,
+   "avg_available": 312.4,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 136.0,
-    "DACIA Sandero": 65.0,
+    "RENAULT Clio V": 140.0,
+    "DACIA Sandero": 66.0,
     "RENAULT Arkana": 43.0,
     "RENAULT Master": 13.0,
     "DACIA Dokker": 3.0,
@@ -343,21 +343,21 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1109.3,
+   "avg_trips_per_day": 1109.4,
    "avg_available": 311.0,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 518.3,
     "DACIA Sandero": 293.0,
     "RENAULT Arkana": 191.9,
     "RENAULT Master": 64.3,
-    "DACIA Dokker": 21.9,
+    "DACIA Dokker": 22.0,
     "RENAULT Kangoo": 13.7,
     "RENAULT Express": 6.3
    }
   },
   "miesiac": {
    "days": 18,
-   "avg_trips_per_day": 1091.4,
+   "avg_trips_per_day": 1091.5,
    "avg_available": 331.9,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 501.6,
