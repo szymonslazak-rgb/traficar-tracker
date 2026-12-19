@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:39:55Z",
+ "generated_at": "2026-12-19T17:49:55Z",
  "zone": "Poznań",
  "days": [
   {
@@ -244,11 +244,11 @@
   },
   {
    "day": "2026-12-18",
-   "trips": 151,
+   "trips": 153,
    "reservations": 35,
    "trips_by_model": {
-    "RENAULT Clio V": 56,
-    "DACIA Sandero": 43,
+    "RENAULT Clio V": 57,
+    "DACIA Sandero": 44,
     "RENAULT Master": 26,
     "RENAULT Arkana": 14,
     "DACIA Dokker": 9,
@@ -260,42 +260,42 @@
   },
   {
    "day": "2026-12-19",
-   "trips": 99,
+   "trips": 100,
    "reservations": 29,
    "trips_by_model": {
     "RENAULT Clio V": 32,
     "DACIA Sandero": 25,
     "RENAULT Master": 23,
-    "DACIA Dokker": 10,
+    "DACIA Dokker": 11,
     "RENAULT Arkana": 5,
     "RENAULT Kangoo": 4
    },
-   "avg_available": 22.3,
-   "reads": 1119,
+   "avg_available": 22.2,
+   "reads": 1129,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 99.0,
-   "avg_available": 22.3,
+   "avg_trips_per_day": 100.0,
+   "avg_available": 22.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 32.0,
     "DACIA Sandero": 25.0,
     "RENAULT Master": 23.0,
-    "DACIA Dokker": 10.0,
+    "DACIA Dokker": 11.0,
     "RENAULT Arkana": 5.0,
     "RENAULT Kangoo": 4.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 187.0,
+   "avg_trips_per_day": 187.3,
    "avg_available": 38.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 62.7,
-    "DACIA Sandero": 55.3,
+    "RENAULT Clio V": 62.9,
+    "DACIA Sandero": 55.4,
     "RENAULT Arkana": 29.4,
     "RENAULT Master": 25.4,
     "DACIA Dokker": 9.3,
@@ -304,11 +304,11 @@
   },
   "miesiac": {
    "days": 16,
-   "avg_trips_per_day": 207.6,
+   "avg_trips_per_day": 207.7,
    "avg_available": 56.9,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 72.1,
-    "DACIA Sandero": 56.3,
+    "RENAULT Clio V": 72.2,
+    "DACIA Sandero": 56.4,
     "RENAULT Arkana": 41.8,
     "RENAULT Master": 23.3,
     "DACIA Dokker": 8.9,
