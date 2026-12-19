@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:44:35Z",
+ "generated_at": "2026-12-19T15:54:35Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -355,12 +355,12 @@
   },
   {
    "day": "2026-12-15",
-   "trips": 572,
+   "trips": 573,
    "reservations": 75,
    "trips_by_model": {
     "RENAULT Clio V": 231,
     "RENAULT Arkana": 166,
-    "DACIA Sandero": 85,
+    "DACIA Sandero": 86,
     "RENAULT Master": 52,
     "DACIA Dokker": 28,
     "RENAULT Kangoo": 8,
@@ -423,43 +423,43 @@
   },
   {
    "day": "2026-12-19",
-   "trips": 310,
-   "reservations": 68,
+   "trips": 316,
+   "reservations": 69,
    "trips_by_model": {
-    "RENAULT Clio V": 148,
-    "RENAULT Arkana": 57,
+    "RENAULT Clio V": 150,
+    "RENAULT Arkana": 59,
     "DACIA Sandero": 47,
     "RENAULT Master": 38,
-    "DACIA Dokker": 15,
+    "DACIA Dokker": 17,
     "RENAULT Kangoo": 5
    },
-   "avg_available": 221.8,
-   "reads": 1004,
+   "avg_available": 221.3,
+   "reads": 1014,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 310.0,
-   "avg_available": 221.8,
+   "avg_trips_per_day": 316.0,
+   "avg_available": 221.3,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 148.0,
-    "RENAULT Arkana": 57.0,
+    "RENAULT Clio V": 150.0,
+    "RENAULT Arkana": 59.0,
     "DACIA Sandero": 47.0,
     "RENAULT Master": 38.0,
-    "DACIA Dokker": 15.0,
+    "DACIA Dokker": 17.0,
     "RENAULT Kangoo": 5.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 616.7,
+   "avg_trips_per_day": 616.9,
    "avg_available": 266.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 256.7,
     "RENAULT Arkana": 180.9,
-    "DACIA Sandero": 87.4,
+    "DACIA Sandero": 87.6,
     "RENAULT Master": 54.0,
     "DACIA Dokker": 28.3,
     "RENAULT Kangoo": 8.0,
@@ -468,7 +468,7 @@
   },
   "miesiac": {
    "days": 25,
-   "avg_trips_per_day": 633.7,
+   "avg_trips_per_day": 633.8,
    "avg_available": 355.4,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 258.0,
