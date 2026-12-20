@@ -1,2 +1,4 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 68733,KK10387,DACIA Sandero,2026-12-20T23:09:16Z,2026-12-20T23:15:16Z,6.0,1.28,52.0,52.0,208,325,przejazd,,54.387908,18.612877,54.399028,18.608032
+68699,KK10243,DACIA Sandero,2026-12-20T23:00:16Z,2026-12-20T23:31:16Z,31.0,0.92,95.0,93.0,600,587,przejazd,,54.321895,18.604679,54.325532,18.591982
+66827,SK971WP,DACIA Sandero,2026-12-20T23:02:16Z,2026-12-20T23:37:16Z,35.0,23.26,95.0,91.0,384,575,przejazd,,54.563895,18.499521,54.368705,18.628883
