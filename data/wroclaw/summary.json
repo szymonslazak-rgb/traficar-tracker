@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:25:39Z",
+ "generated_at": "2026-12-20T01:35:39Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -289,7 +289,7 @@
     "RENAULT Clio V": 1
    },
    "avg_available": 33.5,
-   "reads": 145,
+   "reads": 155,
    "coverage_pct": 100.0
   }
  ],
