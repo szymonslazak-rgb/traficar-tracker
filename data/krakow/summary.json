@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:16:25Z",
+ "generated_at": "2026-12-20T15:26:25Z",
  "zone": "Kraków",
  "days": [
   {
@@ -275,11 +275,11 @@
   },
   {
    "day": "2026-12-19",
-   "trips": 483,
+   "trips": 484,
    "reservations": 89,
    "trips_by_model": {
     "RENAULT Clio V": 227,
-    "DACIA Sandero": 117,
+    "DACIA Sandero": 118,
     "RENAULT Master": 59,
     "DACIA Dokker": 39,
     "RENAULT Kangoo": 19,
@@ -292,31 +292,31 @@
   },
   {
    "day": "2026-12-20",
-   "trips": 184,
-   "reservations": 40,
+   "trips": 189,
+   "reservations": 41,
    "trips_by_model": {
-    "RENAULT Clio V": 76,
-    "DACIA Sandero": 65,
-    "DACIA Dokker": 13,
+    "RENAULT Clio V": 79,
+    "DACIA Sandero": 66,
+    "DACIA Dokker": 14,
     "RENAULT Master": 12,
     "RENAULT Kangoo": 9,
     "RENAULT Arkana": 7,
     "RENAULT Express": 2
    },
-   "avg_available": 115.5,
-   "reads": 975,
+   "avg_available": 115.0,
+   "reads": 985,
    "coverage_pct": 99.9
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 184.0,
-   "avg_available": 115.5,
+   "avg_trips_per_day": 189.0,
+   "avg_available": 115.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 76.0,
-    "DACIA Sandero": 65.0,
-    "DACIA Dokker": 13.0,
+    "RENAULT Clio V": 79.0,
+    "DACIA Sandero": 66.0,
+    "DACIA Dokker": 14.0,
     "RENAULT Master": 12.0,
     "RENAULT Kangoo": 9.0,
     "RENAULT Arkana": 7.0,
@@ -325,11 +325,11 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 468.4,
+   "avg_trips_per_day": 468.6,
    "avg_available": 152.9,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 231.3,
-    "DACIA Sandero": 103.3,
+    "DACIA Sandero": 103.4,
     "RENAULT Master": 50.6,
     "RENAULT Arkana": 37.7,
     "DACIA Dokker": 24.1,
@@ -343,7 +343,7 @@
    "avg_available": 190.6,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 236.1,
-    "DACIA Sandero": 107.3,
+    "DACIA Sandero": 107.4,
     "RENAULT Arkana": 63.5,
     "RENAULT Master": 47.5,
     "DACIA Dokker": 24.1,
