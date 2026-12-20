@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:06:25Z",
+ "generated_at": "2026-12-20T14:16:25Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -276,11 +276,11 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 1098,
+   "trips": 1099,
    "reservations": 161,
    "trips_by_model": {
     "RENAULT Clio V": 510,
-    "DACIA Sandero": 266,
+    "DACIA Sandero": 267,
     "RENAULT Arkana": 232,
     "RENAULT Master": 61,
     "DACIA Dokker": 14,
@@ -327,31 +327,31 @@
   },
   {
    "day": "2026-12-20",
-   "trips": 423,
-   "reservations": 85,
+   "trips": 432,
+   "reservations": 91,
    "trips_by_model": {
-    "RENAULT Clio V": 204,
-    "DACIA Sandero": 118,
-    "RENAULT Arkana": 58,
+    "RENAULT Clio V": 208,
+    "DACIA Sandero": 120,
+    "RENAULT Arkana": 61,
     "RENAULT Master": 27,
     "DACIA Dokker": 8,
     "RENAULT Kangoo": 6,
     "RENAULT Express": 2
    },
-   "avg_available": 300.6,
-   "reads": 905,
+   "avg_available": 299.6,
+   "reads": 915,
    "coverage_pct": 99.9
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 423.0,
-   "avg_available": 300.6,
+   "avg_trips_per_day": 432.0,
+   "avg_available": 299.6,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 204.0,
-    "DACIA Sandero": 118.0,
-    "RENAULT Arkana": 58.0,
+    "RENAULT Clio V": 208.0,
+    "DACIA Sandero": 120.0,
+    "RENAULT Arkana": 61.0,
     "RENAULT Master": 27.0,
     "DACIA Dokker": 8.0,
     "RENAULT Kangoo": 6.0,
@@ -360,11 +360,11 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1118.6,
+   "avg_trips_per_day": 1118.7,
    "avg_available": 305.5,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 533.4,
-    "DACIA Sandero": 290.6,
+    "DACIA Sandero": 290.7,
     "RENAULT Arkana": 191.7,
     "RENAULT Master": 64.4,
     "DACIA Dokker": 19.0,
@@ -374,7 +374,7 @@
   },
   "miesiac": {
    "days": 19,
-   "avg_trips_per_day": 1098.6,
+   "avg_trips_per_day": 1098.7,
    "avg_available": 328.5,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 507.5,
