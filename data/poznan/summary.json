@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:45:39Z",
+ "generated_at": "2026-12-20T01:55:39Z",
  "zone": "Poznań",
  "days": [
   {
@@ -282,8 +282,8 @@
     "RENAULT Clio V": 1,
     "DACIA Sandero": 1
    },
-   "avg_available": 31.2,
-   "reads": 165,
+   "avg_available": 31.3,
+   "reads": 175,
    "coverage_pct": 100.0
   }
  ],
@@ -291,7 +291,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 2.0,
-   "avg_available": 31.2,
+   "avg_available": 31.3,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 1.0,
     "DACIA Sandero": 1.0
