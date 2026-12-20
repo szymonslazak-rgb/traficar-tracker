@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:41:01Z",
+ "generated_at": "2026-12-20T06:51:01Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -335,7 +335,7 @@
     "RENAULT Arkana": 8
    },
    "avg_available": 339.7,
-   "reads": 460,
+   "reads": 470,
    "coverage_pct": 99.8
   }
  ],
