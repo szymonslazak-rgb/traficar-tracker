@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:01:50Z",
+ "generated_at": "2026-12-20T17:11:50Z",
  "zone": "Poznań",
  "days": [
   {
@@ -228,12 +228,12 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 154,
+   "trips": 155,
    "reservations": 34,
    "trips_by_model": {
     "DACIA Sandero": 49,
     "RENAULT Clio V": 46,
-    "RENAULT Arkana": 25,
+    "RENAULT Arkana": 26,
     "RENAULT Master": 17,
     "DACIA Dokker": 12,
     "RENAULT Kangoo": 5
@@ -276,43 +276,43 @@
   },
   {
    "day": "2026-12-20",
-   "trips": 60,
-   "reservations": 12,
+   "trips": 61,
+   "reservations": 13,
    "trips_by_model": {
     "DACIA Sandero": 17,
     "RENAULT Clio V": 16,
     "RENAULT Master": 16,
     "RENAULT Arkana": 5,
-    "RENAULT Kangoo": 3,
+    "RENAULT Kangoo": 4,
     "DACIA Dokker": 3
    },
-   "avg_available": 25.9,
-   "reads": 1080,
+   "avg_available": 25.8,
+   "reads": 1090,
    "coverage_pct": 99.9
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 60.0,
-   "avg_available": 25.9,
+   "avg_trips_per_day": 61.0,
+   "avg_available": 25.8,
    "avg_trips_per_day_by_model": {
     "DACIA Sandero": 17.0,
     "RENAULT Clio V": 16.0,
     "RENAULT Master": 16.0,
     "RENAULT Arkana": 5.0,
-    "RENAULT Kangoo": 3.0,
+    "RENAULT Kangoo": 4.0,
     "DACIA Dokker": 3.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 176.0,
+   "avg_trips_per_day": 176.1,
    "avg_available": 35.4,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 59.4,
     "DACIA Sandero": 53.7,
-    "RENAULT Arkana": 24.9,
+    "RENAULT Arkana": 25.0,
     "RENAULT Master": 23.3,
     "DACIA Dokker": 9.6,
     "RENAULT Kangoo": 5.1
@@ -320,12 +320,12 @@
   },
   "miesiac": {
    "days": 17,
-   "avg_trips_per_day": 204.4,
+   "avg_trips_per_day": 204.5,
    "avg_available": 54.9,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 70.8,
     "DACIA Sandero": 55.4,
-    "RENAULT Arkana": 40.2,
+    "RENAULT Arkana": 40.3,
     "RENAULT Master": 23.6,
     "DACIA Dokker": 9.2,
     "RENAULT Kangoo": 5.1
