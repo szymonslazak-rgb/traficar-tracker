@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:12:40Z",
+ "generated_at": "2026-12-21T04:22:40Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -276,10 +276,10 @@
   },
   {
    "day": "2026-12-17",
-   "trips": 1101,
+   "trips": 1102,
    "reservations": 161,
    "trips_by_model": {
-    "RENAULT Clio V": 511,
+    "RENAULT Clio V": 512,
     "DACIA Sandero": 267,
     "RENAULT Arkana": 233,
     "RENAULT Master": 61,
@@ -327,10 +327,10 @@
   },
   {
    "day": "2026-12-20",
-   "trips": 992,
+   "trips": 993,
    "reservations": 185,
    "trips_by_model": {
-    "RENAULT Clio V": 472,
+    "RENAULT Clio V": 473,
     "DACIA Sandero": 262,
     "RENAULT Arkana": 163,
     "RENAULT Master": 63,
@@ -344,35 +344,35 @@
   },
   {
    "day": "2026-12-21",
-   "trips": 38,
+   "trips": 40,
    "reservations": 4,
    "trips_by_model": {
     "RENAULT Clio V": 20,
     "DACIA Sandero": 11,
-    "RENAULT Arkana": 7
+    "RENAULT Arkana": 9
    },
-   "avg_available": 323.8,
-   "reads": 313,
+   "avg_available": 323.9,
+   "reads": 323,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 38.0,
-   "avg_available": 323.8,
+   "avg_trips_per_day": 40.0,
+   "avg_available": 323.9,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 20.0,
     "DACIA Sandero": 11.0,
-    "RENAULT Arkana": 7.0
+    "RENAULT Arkana": 9.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1104.1,
+   "avg_trips_per_day": 1104.4,
    "avg_available": 298.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 527.7,
+    "RENAULT Clio V": 528.0,
     "DACIA Sandero": 286.3,
     "RENAULT Arkana": 190.1,
     "RENAULT Master": 63.9,
@@ -383,10 +383,10 @@
   },
   "miesiac": {
    "days": 20,
-   "avg_trips_per_day": 1094.8,
+   "avg_trips_per_day": 1095.0,
    "avg_available": 326.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 506.4,
+    "RENAULT Clio V": 506.6,
     "DACIA Sandero": 290.6,
     "RENAULT Arkana": 192.8,
     "RENAULT Master": 62.6,
