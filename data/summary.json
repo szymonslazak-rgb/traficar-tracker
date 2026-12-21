@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:28:04Z",
+ "generated_at": "2026-12-21T10:38:04Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -439,13 +439,13 @@
   },
   {
    "day": "2026-12-20",
-   "trips": 480,
+   "trips": 481,
    "reservations": 71,
    "trips_by_model": {
     "RENAULT Clio V": 217,
     "RENAULT Arkana": 113,
     "DACIA Sandero": 75,
-    "RENAULT Master": 46,
+    "RENAULT Master": 47,
     "DACIA Dokker": 17,
     "RENAULT Kangoo": 9,
     "RENAULT Express": 3
@@ -456,42 +456,42 @@
   },
   {
    "day": "2026-12-21",
-   "trips": 120,
-   "reservations": 38,
+   "trips": 126,
+   "reservations": 40,
    "trips_by_model": {
-    "RENAULT Clio V": 64,
-    "DACIA Sandero": 27,
-    "RENAULT Arkana": 24,
+    "RENAULT Clio V": 68,
+    "DACIA Sandero": 28,
+    "RENAULT Arkana": 25,
     "RENAULT Master": 3,
     "RENAULT Kangoo": 2
    },
-   "avg_available": 247.9,
-   "reads": 688,
+   "avg_available": 246.9,
+   "reads": 698,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 120.0,
-   "avg_available": 247.9,
+   "avg_trips_per_day": 126.0,
+   "avg_available": 246.9,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 64.0,
-    "DACIA Sandero": 27.0,
-    "RENAULT Arkana": 24.0,
+    "RENAULT Clio V": 68.0,
+    "DACIA Sandero": 28.0,
+    "RENAULT Arkana": 25.0,
     "RENAULT Master": 3.0,
     "RENAULT Kangoo": 2.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 598.7,
+   "avg_trips_per_day": 598.9,
    "avg_available": 252.5,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 260.3,
     "RENAULT Arkana": 159.7,
     "DACIA Sandero": 90.0,
-    "RENAULT Master": 52.9,
+    "RENAULT Master": 53.0,
     "DACIA Dokker": 25.4,
     "RENAULT Kangoo": 8.6,
     "RENAULT Express": 1.9
@@ -499,7 +499,7 @@
   },
   "miesiac": {
    "days": 27,
-   "avg_trips_per_day": 630.0,
+   "avg_trips_per_day": 630.1,
    "avg_available": 345.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 258.2,
