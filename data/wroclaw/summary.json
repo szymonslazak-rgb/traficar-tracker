@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:39:30Z",
+ "generated_at": "2026-12-21T16:49:30Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -299,7 +299,7 @@
   {
    "day": "2026-12-21",
    "trips": 72,
-   "reservations": 11,
+   "reservations": 12,
    "trips_by_model": {
     "RENAULT Clio V": 25,
     "RENAULT Arkana": 24,
@@ -309,7 +309,7 @@
     "RENAULT Kangoo": 2
    },
    "avg_available": 32.8,
-   "reads": 1043,
+   "reads": 1053,
    "coverage_pct": 98.5
   }
  ],
