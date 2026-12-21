@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:29:30Z",
+ "generated_at": "2026-12-21T17:39:30Z",
  "zone": "Poznań",
  "days": [
   {
@@ -276,10 +276,10 @@
   },
   {
    "day": "2026-12-20",
-   "trips": 111,
+   "trips": 112,
    "reservations": 18,
    "trips_by_model": {
-    "RENAULT Clio V": 34,
+    "RENAULT Clio V": 35,
     "DACIA Sandero": 33,
     "RENAULT Master": 24,
     "RENAULT Arkana": 8,
@@ -292,30 +292,30 @@
   },
   {
    "day": "2026-12-21",
-   "trips": 62,
-   "reservations": 24,
+   "trips": 65,
+   "reservations": 25,
    "trips_by_model": {
-    "RENAULT Clio V": 19,
-    "DACIA Sandero": 17,
-    "RENAULT Master": 11,
+    "RENAULT Clio V": 20,
+    "DACIA Sandero": 18,
+    "RENAULT Master": 12,
     "DACIA Dokker": 6,
     "RENAULT Kangoo": 5,
     "RENAULT Arkana": 4
    },
-   "avg_available": 28.7,
-   "reads": 1093,
+   "avg_available": 28.5,
+   "reads": 1103,
    "coverage_pct": 98.6
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 62.0,
-   "avg_available": 28.7,
+   "avg_trips_per_day": 65.0,
+   "avg_available": 28.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 19.0,
-    "DACIA Sandero": 17.0,
-    "RENAULT Master": 11.0,
+    "RENAULT Clio V": 20.0,
+    "DACIA Sandero": 18.0,
+    "RENAULT Master": 12.0,
     "DACIA Dokker": 6.0,
     "RENAULT Kangoo": 5.0,
     "RENAULT Arkana": 4.0
@@ -323,10 +323,10 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 163.4,
+   "avg_trips_per_day": 163.6,
    "avg_available": 31.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 56.4,
+    "RENAULT Clio V": 56.6,
     "DACIA Sandero": 50.9,
     "RENAULT Master": 23.0,
     "RENAULT Arkana": 19.0,
@@ -336,10 +336,10 @@
   },
   "miesiac": {
    "days": 18,
-   "avg_trips_per_day": 199.8,
+   "avg_trips_per_day": 199.9,
    "avg_available": 53.4,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 69.0,
+    "RENAULT Clio V": 69.1,
     "DACIA Sandero": 54.4,
     "RENAULT Arkana": 38.6,
     "RENAULT Master": 23.7,
