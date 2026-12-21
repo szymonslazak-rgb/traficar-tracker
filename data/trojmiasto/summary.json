@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:49:16Z",
+ "generated_at": "2026-12-21T23:59:16Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -344,15 +344,15 @@
   },
   {
    "day": "2026-12-21",
-   "trips": 993,
+   "trips": 995,
    "reservations": 153,
    "trips_by_model": {
-    "RENAULT Clio V": 493,
+    "RENAULT Clio V": 494,
     "DACIA Sandero": 263,
     "RENAULT Arkana": 152,
     "RENAULT Master": 49,
     "DACIA Dokker": 21,
-    "RENAULT Kangoo": 12,
+    "RENAULT Kangoo": 13,
     "RENAULT Express": 3
    },
    "avg_available": 260.0,
@@ -361,49 +361,49 @@
   },
   {
    "day": "2026-12-22",
-   "trips": 3,
+   "trips": 4,
    "reservations": 3,
    "trips_by_model": {
+    "RENAULT Arkana": 2,
     "DACIA Sandero": 1,
-    "RENAULT Clio V": 1,
-    "RENAULT Arkana": 1
+    "RENAULT Clio V": 1
    },
-   "avg_available": 301.6,
-   "reads": 50,
+   "avg_available": 301.9,
+   "reads": 60,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 3.0,
-   "avg_available": 301.6,
+   "avg_trips_per_day": 4.0,
+   "avg_available": 301.9,
    "avg_trips_per_day_by_model": {
+    "RENAULT Arkana": 2.0,
     "DACIA Sandero": 1.0,
-    "RENAULT Clio V": 1.0,
-    "RENAULT Arkana": 1.0
+    "RENAULT Clio V": 1.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1097.9,
+   "avg_trips_per_day": 1098.1,
    "avg_available": 288.4,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 524.4,
+    "RENAULT Clio V": 524.6,
     "DACIA Sandero": 285.1,
     "RENAULT Arkana": 187.3,
     "RENAULT Master": 63.3,
     "DACIA Dokker": 19.4,
-    "RENAULT Kangoo": 13.1,
+    "RENAULT Kangoo": 13.3,
     "RENAULT Express": 5.1
    }
   },
   "miesiac": {
    "days": 21,
-   "avg_trips_per_day": 1093.2,
+   "avg_trips_per_day": 1093.3,
    "avg_available": 323.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 507.1,
+    "RENAULT Clio V": 507.2,
     "DACIA Sandero": 290.2,
     "RENAULT Arkana": 191.3,
     "RENAULT Master": 62.2,
