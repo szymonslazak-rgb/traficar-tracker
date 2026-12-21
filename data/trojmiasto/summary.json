@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:12:40Z",
+ "generated_at": "2026-12-21T09:22:40Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -327,12 +327,12 @@
   },
   {
    "day": "2026-12-20",
-   "trips": 999,
+   "trips": 1000,
    "reservations": 185,
    "trips_by_model": {
     "RENAULT Clio V": 477,
     "DACIA Sandero": 263,
-    "RENAULT Arkana": 163,
+    "RENAULT Arkana": 164,
     "RENAULT Master": 64,
     "DACIA Dokker": 18,
     "RENAULT Kangoo": 12,
@@ -344,43 +344,43 @@
   },
   {
    "day": "2026-12-21",
-   "trips": 171,
-   "reservations": 29,
+   "trips": 180,
+   "reservations": 31,
    "trips_by_model": {
-    "RENAULT Clio V": 91,
-    "DACIA Sandero": 42,
+    "RENAULT Clio V": 95,
+    "DACIA Sandero": 46,
     "RENAULT Arkana": 34,
-    "RENAULT Master": 2,
+    "RENAULT Master": 3,
     "RENAULT Kangoo": 1,
     "DACIA Dokker": 1
    },
-   "avg_available": 310.7,
-   "reads": 613,
+   "avg_available": 309.6,
+   "reads": 623,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 171.0,
-   "avg_available": 310.7,
+   "avg_trips_per_day": 180.0,
+   "avg_available": 309.6,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 91.0,
-    "DACIA Sandero": 42.0,
+    "RENAULT Clio V": 95.0,
+    "DACIA Sandero": 46.0,
     "RENAULT Arkana": 34.0,
-    "RENAULT Master": 2.0,
+    "RENAULT Master": 3.0,
     "RENAULT Kangoo": 1.0,
     "DACIA Dokker": 1.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1106.3,
+   "avg_trips_per_day": 1106.4,
    "avg_available": 298.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 528.7,
     "DACIA Sandero": 286.9,
-    "RENAULT Arkana": 190.6,
+    "RENAULT Arkana": 190.7,
     "RENAULT Master": 64.0,
     "DACIA Dokker": 17.7,
     "RENAULT Kangoo": 13.7,
@@ -389,7 +389,7 @@
   },
   "miesiac": {
    "days": 20,
-   "avg_trips_per_day": 1095.6,
+   "avg_trips_per_day": 1095.7,
    "avg_available": 326.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 506.8,
