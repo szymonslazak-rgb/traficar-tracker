@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:07:49Z",
+ "generated_at": "2026-12-22T16:17:49Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -326,8 +326,8 @@
     "RENAULT Master": 2,
     "RENAULT Express": 1
    },
-   "avg_available": 31.2,
-   "reads": 1000,
+   "avg_available": 31.0,
+   "reads": 1010,
    "coverage_pct": 97.4
   }
  ],
@@ -335,7 +335,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 53.0,
-   "avg_available": 31.2,
+   "avg_available": 31.0,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 24.0,
     "RENAULT Arkana": 16.0,
