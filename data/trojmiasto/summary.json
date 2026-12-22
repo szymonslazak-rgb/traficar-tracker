@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:34:45Z",
+ "generated_at": "2026-12-22T23:44:16Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -361,12 +361,12 @@
   },
   {
    "day": "2026-12-22",
-   "trips": 1077,
+   "trips": 1080,
    "reservations": 281,
    "trips_by_model": {
-    "RENAULT Clio V": 559,
-    "DACIA Sandero": 287,
-    "RENAULT Arkana": 137,
+    "RENAULT Clio V": 560,
+    "DACIA Sandero": 288,
+    "RENAULT Arkana": 138,
     "RENAULT Master": 59,
     "DACIA Dokker": 22,
     "RENAULT Kangoo": 8,
@@ -378,35 +378,37 @@
   },
   {
    "day": "2026-12-23",
-   "trips": 5,
+   "trips": 6,
    "reservations": 3,
    "trips_by_model": {
     "RENAULT Clio V": 3,
-    "RENAULT Arkana": 2
+    "RENAULT Arkana": 2,
+    "DACIA Sandero": 1
    },
-   "avg_available": 251.2,
-   "reads": 34,
+   "avg_available": 252.3,
+   "reads": 44,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 5.0,
-   "avg_available": 251.2,
+   "avg_trips_per_day": 6.0,
+   "avg_available": 252.3,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 3.0,
-    "RENAULT Arkana": 2.0
+    "RENAULT Arkana": 2.0,
+    "DACIA Sandero": 1.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1105.9,
+   "avg_trips_per_day": 1106.3,
    "avg_available": 275.9,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 529.9,
-    "DACIA Sandero": 289.0,
-    "RENAULT Arkana": 183.9,
+    "RENAULT Clio V": 530.0,
+    "DACIA Sandero": 289.1,
+    "RENAULT Arkana": 184.0,
     "RENAULT Master": 65.6,
     "DACIA Dokker": 20.1,
     "RENAULT Kangoo": 12.9,
@@ -415,12 +417,12 @@
   },
   "miesiac": {
    "days": 22,
-   "avg_trips_per_day": 1095.8,
+   "avg_trips_per_day": 1096.0,
    "avg_available": 318.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 510.5,
+    "RENAULT Clio V": 510.6,
     "DACIA Sandero": 291.2,
-    "RENAULT Arkana": 189.5,
+    "RENAULT Arkana": 189.6,
     "RENAULT Master": 62.3,
     "DACIA Dokker": 23.5,
     "RENAULT Kangoo": 12.5,
