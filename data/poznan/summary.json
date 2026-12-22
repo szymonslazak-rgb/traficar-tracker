@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:58:45Z",
+ "generated_at": "2026-12-22T18:08:45Z",
  "zone": "Poznań",
  "days": [
   {
@@ -319,8 +319,8 @@
     "RENAULT Kangoo": 5
    },
    "avg_available": 20.7,
-   "reads": 1035,
-   "coverage_pct": 90.9
+   "reads": 1045,
+   "coverage_pct": 91.0
   }
  ],
  "periods": {
