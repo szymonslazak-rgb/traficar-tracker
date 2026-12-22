@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+68469,WE6W773,RENAULT Clio V,2026-12-22T23:03:45Z,2026-12-22T23:08:45Z,5.0,0.03,50.0,50.0,168,280,rezerwacja,,54.45773,18.533903,54.458007,18.534009
