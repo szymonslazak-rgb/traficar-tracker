@@ -1,2 +1,4 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 68469,WE6W773,RENAULT Clio V,2026-12-22T23:03:45Z,2026-12-22T23:08:45Z,5.0,0.03,50.0,50.0,168,280,rezerwacja,,54.45773,18.533903,54.458007,18.534009
+83757,KK7218H,RENAULT Arkana,2026-12-22T23:02:45Z,2026-12-22T23:10:45Z,8.0,3.3,75.0,73.0,304,528,przejazd,,54.476609,18.551238,54.447085,18.557045
+69734,KK06720,RENAULT Arkana,2026-12-22T23:07:45Z,2026-12-22T23:17:45Z,10.0,0.0,74.0,74.0,296,528,rezerwacja,,54.55517,18.491953,54.555193,18.491981

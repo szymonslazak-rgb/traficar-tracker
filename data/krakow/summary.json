@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:08:45Z",
+ "generated_at": "2026-12-22T23:18:45Z",
  "zone": "Kraków",
  "days": [
   {
@@ -347,7 +347,7 @@
    "reservations": 0,
    "trips_by_model": {},
    "avg_available": 65.0,
-   "reads": 9,
+   "reads": 19,
    "coverage_pct": 100.0
   }
  ],
