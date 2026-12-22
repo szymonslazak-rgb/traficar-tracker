@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:17:49Z",
+ "generated_at": "2026-12-22T15:27:49Z",
  "zone": "Kraków",
  "days": [
   {
@@ -337,16 +337,16 @@
     "RENAULT Express": 4,
     "RENAULT Arkana": 1
    },
-   "avg_available": 75.4,
-   "reads": 950,
-   "coverage_pct": 97.2
+   "avg_available": 75.0,
+   "reads": 960,
+   "coverage_pct": 97.3
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
    "avg_trips_per_day": 138.0,
-   "avg_available": 75.4,
+   "avg_available": 75.0,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 64.0,
     "DACIA Sandero": 36.0,
