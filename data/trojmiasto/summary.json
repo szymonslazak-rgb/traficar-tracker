@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:24:16Z",
+ "generated_at": "2026-12-23T02:34:16Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -378,25 +378,25 @@
   },
   {
    "day": "2026-12-23",
-   "trips": 53,
+   "trips": 54,
    "reservations": 38,
    "trips_by_model": {
-    "RENAULT Clio V": 26,
+    "RENAULT Clio V": 27,
     "DACIA Sandero": 17,
     "RENAULT Arkana": 10
    },
-   "avg_available": 261.1,
-   "reads": 204,
+   "avg_available": 261.5,
+   "reads": 214,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 53.0,
-   "avg_available": 261.1,
+   "avg_trips_per_day": 54.0,
+   "avg_available": 261.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 26.0,
+    "RENAULT Clio V": 27.0,
     "DACIA Sandero": 17.0,
     "RENAULT Arkana": 10.0
    }
