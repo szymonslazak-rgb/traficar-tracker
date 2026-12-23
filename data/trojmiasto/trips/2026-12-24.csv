@@ -1,2 +1,4 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 83705,KK7310H,RENAULT Arkana,2026-12-23T23:01:27Z,2026-12-23T23:02:27Z,1.0,0.01,30.0,30.0,214,214,rezerwacja,,54.377612,18.623762,54.377615,18.623628
+83771,KK7240H,RENAULT Arkana,2026-12-23T23:10:27Z,2026-12-23T23:26:52Z,16.4,0.01,22.0,22.0,88,88,rezerwacja,,54.468279,18.487488,54.468358,18.487514
+78409,DW3WJ12,RENAULT Arkana,2026-12-23T23:12:52Z,2026-12-23T23:28:52Z,16.0,0.0,25.0,25.0,104,104,rezerwacja,,54.474085,18.483552,54.474085,18.483552
