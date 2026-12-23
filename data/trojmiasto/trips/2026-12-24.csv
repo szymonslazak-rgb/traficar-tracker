@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+83705,KK7310H,RENAULT Arkana,2026-12-23T23:01:27Z,2026-12-23T23:02:27Z,1.0,0.01,30.0,30.0,214,214,rezerwacja,,54.377612,18.623762,54.377615,18.623628
