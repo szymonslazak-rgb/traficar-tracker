@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:26:27Z",
+ "generated_at": "2026-12-23T18:36:27Z",
  "zone": "Poznań",
  "days": [
   {
@@ -334,16 +334,16 @@
     "RENAULT Arkana": 3,
     "RENAULT Kangoo": 3
    },
-   "avg_available": 20.3,
-   "reads": 1129,
-   "coverage_pct": 96.8
+   "avg_available": 20.2,
+   "reads": 1139,
+   "coverage_pct": 96.9
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
    "avg_trips_per_day": 32.0,
-   "avg_available": 20.3,
+   "avg_available": 20.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Master": 11.0,
     "RENAULT Clio V": 7.0,
