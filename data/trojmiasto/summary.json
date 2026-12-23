@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:16:27Z",
+ "generated_at": "2026-12-23T19:26:27Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -361,10 +361,10 @@
   },
   {
    "day": "2026-12-22",
-   "trips": 1133,
+   "trips": 1134,
    "reservations": 281,
    "trips_by_model": {
-    "RENAULT Clio V": 582,
+    "RENAULT Clio V": 583,
     "DACIA Sandero": 303,
     "RENAULT Arkana": 149,
     "RENAULT Master": 64,
@@ -378,32 +378,32 @@
   },
   {
    "day": "2026-12-23",
-   "trips": 782,
-   "reservations": 200,
+   "trips": 786,
+   "reservations": 201,
    "trips_by_model": {
-    "RENAULT Clio V": 422,
+    "RENAULT Clio V": 424,
     "DACIA Sandero": 193,
-    "RENAULT Arkana": 83,
-    "RENAULT Master": 50,
+    "RENAULT Arkana": 84,
+    "RENAULT Master": 51,
     "DACIA Dokker": 16,
     "RENAULT Kangoo": 13,
     "RENAULT Express": 5
    },
-   "avg_available": 197.8,
-   "reads": 1179,
+   "avg_available": 197.5,
+   "reads": 1189,
    "coverage_pct": 97.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 782.0,
-   "avg_available": 197.8,
+   "avg_trips_per_day": 786.0,
+   "avg_available": 197.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 422.0,
+    "RENAULT Clio V": 424.0,
     "DACIA Sandero": 193.0,
-    "RENAULT Arkana": 83.0,
-    "RENAULT Master": 50.0,
+    "RENAULT Arkana": 84.0,
+    "RENAULT Master": 51.0,
     "DACIA Dokker": 16.0,
     "RENAULT Kangoo": 13.0,
     "RENAULT Express": 5.0
@@ -411,10 +411,10 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1118.0,
+   "avg_trips_per_day": 1118.1,
    "avg_available": 275.9,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 534.9,
+    "RENAULT Clio V": 535.0,
     "DACIA Sandero": 292.7,
     "RENAULT Arkana": 186.4,
     "RENAULT Master": 66.3,
@@ -428,7 +428,7 @@
    "avg_trips_per_day": 1099.7,
    "avg_available": 318.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 512.1,
+    "RENAULT Clio V": 512.2,
     "DACIA Sandero": 292.4,
     "RENAULT Arkana": 190.4,
     "RENAULT Master": 62.5,
