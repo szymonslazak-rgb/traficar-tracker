@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:45:06Z",
+ "generated_at": "2026-12-23T16:51:06Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -389,16 +389,16 @@
     "RENAULT Kangoo": 9,
     "RENAULT Express": 3
    },
-   "avg_available": 203.5,
-   "reads": 1064,
-   "coverage_pct": 99.9
+   "avg_available": 203.3,
+   "reads": 1069,
+   "coverage_pct": 99.8
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
    "avg_trips_per_day": 633.0,
-   "avg_available": 203.5,
+   "avg_available": 203.3,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 336.0,
     "DACIA Sandero": 159.0,
