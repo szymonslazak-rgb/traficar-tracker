@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:18:42Z",
+ "generated_at": "2026-12-24T17:28:42Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -378,11 +378,11 @@
   },
   {
    "day": "2026-12-23",
-   "trips": 987,
+   "trips": 988,
    "reservations": 223,
    "trips_by_model": {
     "RENAULT Clio V": 519,
-    "DACIA Sandero": 245,
+    "DACIA Sandero": 246,
     "RENAULT Arkana": 117,
     "RENAULT Master": 64,
     "DACIA Dokker": 19,
@@ -395,31 +395,31 @@
   },
   {
    "day": "2026-12-24",
-   "trips": 263,
-   "reservations": 75,
+   "trips": 269,
+   "reservations": 76,
    "trips_by_model": {
-    "RENAULT Clio V": 150,
-    "DACIA Sandero": 75,
-    "RENAULT Arkana": 30,
+    "RENAULT Clio V": 152,
+    "DACIA Sandero": 77,
+    "RENAULT Arkana": 32,
     "RENAULT Master": 4,
     "DACIA Dokker": 2,
     "RENAULT Express": 1,
     "RENAULT Kangoo": 1
    },
-   "avg_available": 166.9,
-   "reads": 1067,
+   "avg_available": 166.2,
+   "reads": 1077,
    "coverage_pct": 97.2
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 263.0,
-   "avg_available": 166.9,
+   "avg_trips_per_day": 269.0,
+   "avg_available": 166.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 150.0,
-    "DACIA Sandero": 75.0,
-    "RENAULT Arkana": 30.0,
+    "RENAULT Clio V": 152.0,
+    "DACIA Sandero": 77.0,
+    "RENAULT Arkana": 32.0,
     "RENAULT Master": 4.0,
     "DACIA Dokker": 2.0,
     "RENAULT Express": 1.0,
@@ -428,11 +428,11 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 1112.1,
+   "avg_trips_per_day": 1112.3,
    "avg_available": 259.4,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 539.3,
-    "DACIA Sandero": 290.1,
+    "DACIA Sandero": 290.3,
     "RENAULT Arkana": 177.9,
     "RENAULT Master": 65.7,
     "DACIA Dokker": 20.6,
@@ -442,7 +442,7 @@
   },
   "miesiac": {
    "days": 23,
-   "avg_trips_per_day": 1095.9,
+   "avg_trips_per_day": 1096.0,
    "avg_available": 313.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 512.9,
