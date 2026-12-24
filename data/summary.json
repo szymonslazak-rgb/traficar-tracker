@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:01:52Z",
+ "generated_at": "2026-12-24T04:11:52Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -508,14 +508,14 @@
   {
    "day": "2026-12-24",
    "trips": 16,
-   "reservations": 5,
+   "reservations": 6,
    "trips_by_model": {
     "RENAULT Clio V": 12,
     "RENAULT Arkana": 3,
     "DACIA Sandero": 1
    },
    "avg_available": 161.9,
-   "reads": 302,
+   "reads": 312,
    "coverage_pct": 100.0
   }
  ],
