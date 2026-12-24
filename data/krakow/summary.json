@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:48:42Z",
+ "generated_at": "2026-12-24T19:58:42Z",
  "zone": "Kraków",
  "days": [
   {
@@ -343,13 +343,13 @@
   },
   {
    "day": "2026-12-23",
-   "trips": 152,
+   "trips": 154,
    "reservations": 43,
    "trips_by_model": {
     "RENAULT Clio V": 40,
     "DACIA Dokker": 35,
     "RENAULT Master": 30,
-    "DACIA Sandero": 19,
+    "DACIA Sandero": 21,
     "RENAULT Kangoo": 14,
     "RENAULT Express": 11,
     "RENAULT Arkana": 3
@@ -360,11 +360,11 @@
   },
   {
    "day": "2026-12-24",
-   "trips": 17,
-   "reservations": 4,
+   "trips": 20,
+   "reservations": 5,
    "trips_by_model": {
-    "RENAULT Clio V": 4,
-    "DACIA Dokker": 4,
+    "RENAULT Clio V": 6,
+    "DACIA Dokker": 5,
     "RENAULT Kangoo": 2,
     "RENAULT Express": 2,
     "DACIA Sandero": 2,
@@ -372,18 +372,18 @@
     "RENAULT Arkana": 1
    },
    "avg_available": 44.5,
-   "reads": 1217,
+   "reads": 1227,
    "coverage_pct": 97.5
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 17.0,
+   "avg_trips_per_day": 20.0,
    "avg_available": 44.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 4.0,
-    "DACIA Dokker": 4.0,
+    "RENAULT Clio V": 6.0,
+    "DACIA Dokker": 5.0,
     "RENAULT Kangoo": 2.0,
     "RENAULT Express": 2.0,
     "DACIA Sandero": 2.0,
@@ -393,11 +393,11 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 388.1,
+   "avg_trips_per_day": 388.4,
    "avg_available": 97.6,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 180.9,
-    "DACIA Sandero": 96.1,
+    "DACIA Sandero": 96.4,
     "RENAULT Master": 45.1,
     "DACIA Dokker": 28.7,
     "RENAULT Kangoo": 18.9,
@@ -407,11 +407,11 @@
   },
   "miesiac": {
    "days": 21,
-   "avg_trips_per_day": 468.1,
+   "avg_trips_per_day": 468.2,
    "avg_available": 169.1,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 218.0,
-    "DACIA Sandero": 103.1,
+    "DACIA Sandero": 103.2,
     "RENAULT Arkana": 53.3,
     "RENAULT Master": 45.3,
     "DACIA Dokker": 25.2,
