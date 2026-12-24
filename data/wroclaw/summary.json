@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:52:51Z",
+ "generated_at": "2026-12-24T15:02:51Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -348,27 +348,27 @@
   },
   {
    "day": "2026-12-24",
-   "trips": 29,
+   "trips": 31,
    "reservations": 14,
    "trips_by_model": {
     "RENAULT Arkana": 14,
-    "RENAULT Clio V": 11,
+    "RENAULT Clio V": 13,
     "DACIA Dokker": 3,
     "RENAULT Master": 1
    },
-   "avg_available": 21.8,
-   "reads": 952,
+   "avg_available": 21.7,
+   "reads": 962,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 29.0,
-   "avg_available": 21.8,
+   "avg_trips_per_day": 31.0,
+   "avg_available": 21.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Arkana": 14.0,
-    "RENAULT Clio V": 11.0,
+    "RENAULT Clio V": 13.0,
     "DACIA Dokker": 3.0,
     "RENAULT Master": 1.0
    }
