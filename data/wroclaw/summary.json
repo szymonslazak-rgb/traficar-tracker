@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:11:52Z",
+ "generated_at": "2026-12-24T03:21:52Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -351,8 +351,8 @@
    "trips": 0,
    "reservations": 0,
    "trips_by_model": {},
-   "avg_available": 29.4,
-   "reads": 252,
+   "avg_available": 29.5,
+   "reads": 262,
    "coverage_pct": 100.0
   }
  ],
@@ -360,7 +360,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 0.0,
-   "avg_available": 29.4,
+   "avg_available": 29.5,
    "avg_trips_per_day_by_model": {}
   },
   "tydzien": {
