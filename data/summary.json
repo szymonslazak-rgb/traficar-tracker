@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:12:51Z",
+ "generated_at": "2026-12-24T11:22:51Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -515,8 +515,8 @@
     "RENAULT Arkana": 5,
     "DACIA Dokker": 3
    },
-   "avg_available": 155.1,
-   "reads": 732,
+   "avg_available": 154.6,
+   "reads": 742,
    "coverage_pct": 100.0
   }
  ],
@@ -524,7 +524,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 62.0,
-   "avg_available": 155.1,
+   "avg_available": 154.6,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 46.0,
     "DACIA Sandero": 8.0,
