@@ -1,2 +1,3 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 66452,KR8YH13,RENAULT Clio V,2026-12-24T00:05:52Z,2026-12-24T03:04:52Z,179.0,4.04,20.0,11.0,72,66,przejazd,,50.048638,19.96006,50.083523,19.94426
+52812,WE3C396,DACIA Dokker,2026-12-24T08:02:28Z,2026-12-24T09:12:28Z,70.0,0.01,24.0,20.0,96,125,postoj,,50.057801,20.00022,50.057753,20.000186
