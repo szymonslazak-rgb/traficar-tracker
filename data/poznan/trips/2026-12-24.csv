@@ -1,2 +1,3 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 68728,KK10426,DACIA Sandero,2026-12-23T23:03:27Z,2026-12-24T00:32:52Z,89.4,11.2,48.0,44.0,192,275,przejazd,,52.339907,16.872125,52.429102,16.94884
+60668,KR2YE46,RENAULT Clio V,2026-12-24T05:55:28Z,2026-12-24T06:27:28Z,32.0,0.0,39.0,39.0,213,213,postoj,,52.405415,16.912698,52.405402,16.912737
