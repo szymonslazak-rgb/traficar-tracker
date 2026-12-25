@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:38:27Z",
+ "generated_at": "2026-12-25T20:48:27Z",
  "zone": "Poznań",
  "days": [
   {
@@ -356,7 +356,7 @@
   {
    "day": "2026-12-25",
    "trips": 34,
-   "reservations": 12,
+   "reservations": 13,
    "trips_by_model": {
     "RENAULT Arkana": 10,
     "DACIA Sandero": 10,
@@ -365,7 +365,7 @@
     "RENAULT Kangoo": 1
    },
    "avg_available": 23.3,
-   "reads": 1260,
+   "reads": 1270,
    "coverage_pct": 97.1
   }
  ],
