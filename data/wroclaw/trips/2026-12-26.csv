@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+60631,WE5L817,RENAULT Clio V,2026-12-25T23:02:50Z,2026-12-25T23:43:50Z,41.0,0.03,45.0,91.0,253,520,postoj,,51.10438,17.028597,51.104596,17.028452
