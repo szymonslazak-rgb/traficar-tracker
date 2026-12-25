@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:13:50Z",
+ "generated_at": "2026-12-25T23:23:50Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -382,7 +382,7 @@
    "reservations": 0,
    "trips_by_model": {},
    "avg_available": 37.1,
-   "reads": 14,
+   "reads": 24,
    "coverage_pct": 100.0
   }
  ],
