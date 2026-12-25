@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:45:10Z",
+ "generated_at": "2026-12-25T11:55:10Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -490,14 +490,14 @@
   },
   {
    "day": "2026-12-23",
-   "trips": 488,
+   "trips": 489,
    "reservations": 99,
    "trips_by_model": {
     "RENAULT Clio V": 260,
     "DACIA Sandero": 94,
     "RENAULT Arkana": 57,
     "RENAULT Master": 51,
-    "DACIA Dokker": 14,
+    "DACIA Dokker": 15,
     "RENAULT Kangoo": 10,
     "RENAULT Express": 2
    },
@@ -507,10 +507,10 @@
   },
   {
    "day": "2026-12-24",
-   "trips": 296,
+   "trips": 297,
    "reservations": 70,
    "trips_by_model": {
-    "RENAULT Clio V": 180,
+    "RENAULT Clio V": 181,
     "DACIA Sandero": 56,
     "RENAULT Arkana": 41,
     "DACIA Dokker": 8,
@@ -523,46 +523,46 @@
   },
   {
    "day": "2026-12-25",
-   "trips": 48,
-   "reservations": 14,
+   "trips": 49,
+   "reservations": 15,
    "trips_by_model": {
-    "RENAULT Clio V": 25,
+    "RENAULT Clio V": 26,
     "DACIA Sandero": 12,
     "RENAULT Arkana": 11
    },
    "avg_available": 171.4,
-   "reads": 765,
+   "reads": 775,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 48.0,
+   "avg_trips_per_day": 49.0,
    "avg_available": 171.4,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 25.0,
+    "RENAULT Clio V": 26.0,
     "DACIA Sandero": 12.0,
     "RENAULT Arkana": 11.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 529.1,
+   "avg_trips_per_day": 529.4,
    "avg_available": 197.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 263.4,
+    "RENAULT Clio V": 263.6,
     "RENAULT Arkana": 98.3,
     "DACIA Sandero": 90.4,
     "RENAULT Master": 45.0,
-    "DACIA Dokker": 21.3,
+    "DACIA Dokker": 21.4,
     "RENAULT Kangoo": 8.7,
     "RENAULT Express": 2.0
    }
   },
   "miesiac": {
    "days": 30,
-   "avg_trips_per_day": 619.8,
+   "avg_trips_per_day": 619.9,
    "avg_available": 319.5,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 261.5,
