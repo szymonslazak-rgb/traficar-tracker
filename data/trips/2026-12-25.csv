@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+79044,KK21068,RENAULT Clio V,2026-12-24T23:26:26Z,2026-12-24T23:58:26Z,32.0,4.26,96.0,91.0,328,520,przejazd,,52.25705,21.051133,52.228005,21.092043
