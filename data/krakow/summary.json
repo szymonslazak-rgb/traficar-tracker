@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:53:50Z",
+ "generated_at": "2026-12-25T23:03:50Z",
  "zone": "Kraków",
  "days": [
   {
@@ -386,50 +386,53 @@
     "RENAULT Master": 4,
     "DACIA Dokker": 1
    },
-   "avg_available": 64.4,
-   "reads": 1395,
+   "avg_available": 64.5,
+   "reads": 1401,
    "coverage_pct": 97.3
+  },
+  {
+   "day": "2026-12-26",
+   "trips": 0,
+   "reservations": 0,
+   "trips_by_model": {},
+   "avg_available": 88.0,
+   "reads": 4,
+   "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 98.0,
-   "avg_available": 64.4,
-   "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 53.0,
-    "DACIA Sandero": 35.0,
-    "RENAULT Arkana": 5.0,
-    "RENAULT Master": 4.0,
-    "DACIA Dokker": 1.0
-   }
+   "avg_trips_per_day": 0.0,
+   "avg_available": 88.0,
+   "avg_trips_per_day_by_model": {}
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 339.3,
-   "avg_available": 83.9,
+   "avg_trips_per_day": 281.1,
+   "avg_available": 76.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 155.1,
-    "DACIA Sandero": 87.9,
-    "RENAULT Master": 37.1,
-    "DACIA Dokker": 27.3,
-    "RENAULT Kangoo": 16.7,
-    "RENAULT Arkana": 9.1,
-    "RENAULT Express": 6.0
+    "RENAULT Clio V": 126.1,
+    "DACIA Sandero": 73.0,
+    "RENAULT Master": 29.9,
+    "DACIA Dokker": 24.3,
+    "RENAULT Kangoo": 13.4,
+    "RENAULT Arkana": 8.9,
+    "RENAULT Express": 5.6
    }
   },
   "miesiac": {
-   "days": 22,
-   "avg_trips_per_day": 451.4,
-   "avg_available": 163.5,
+   "days": 23,
+   "avg_trips_per_day": 436.0,
+   "avg_available": 159.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 210.5,
-    "DACIA Sandero": 99.5,
-    "RENAULT Arkana": 51.2,
-    "RENAULT Master": 43.4,
-    "DACIA Dokker": 24.5,
-    "RENAULT Kangoo": 16.1,
-    "RENAULT Express": 6.1
+    "RENAULT Clio V": 203.6,
+    "DACIA Sandero": 96.7,
+    "RENAULT Arkana": 49.2,
+    "RENAULT Master": 41.7,
+    "DACIA Dokker": 23.5,
+    "RENAULT Kangoo": 15.4,
+    "RENAULT Express": 5.9
    }
   }
  }
