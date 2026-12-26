@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:10:02Z",
+ "generated_at": "2026-12-26T17:20:02Z",
  "zone": "Poznań",
  "days": [
   {
@@ -379,7 +379,7 @@
     "RENAULT Master": 3
    },
    "avg_available": 29.4,
-   "reads": 1089,
+   "reads": 1099,
    "coverage_pct": 99.9
   }
  ],
