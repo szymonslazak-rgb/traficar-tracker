@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+79199,KK21723,RENAULT Clio V,2026-12-26T23:06:26Z,2026-12-26T23:07:26Z,1.0,0.01,87.0,87.0,493,493,rezerwacja,,51.132511,16.989348,51.132606,16.989302
