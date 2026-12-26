@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:45:26Z",
+ "generated_at": "2026-12-26T23:55:26Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -539,14 +539,14 @@
   },
   {
    "day": "2026-12-26",
-   "trips": 336,
+   "trips": 339,
    "reservations": 54,
    "trips_by_model": {
     "RENAULT Clio V": 185,
-    "RENAULT Arkana": 79,
+    "RENAULT Arkana": 81,
     "DACIA Sandero": 54,
     "RENAULT Master": 11,
-    "RENAULT Kangoo": 5,
+    "RENAULT Kangoo": 6,
     "DACIA Dokker": 2
    },
    "avg_available": 221.3,
@@ -555,52 +555,54 @@
   },
   {
    "day": "2026-12-27",
-   "trips": 2,
+   "trips": 3,
    "reservations": 0,
    "trips_by_model": {
     "RENAULT Clio V": 1,
-    "DACIA Sandero": 1
+    "DACIA Sandero": 1,
+    "RENAULT Arkana": 1
    },
-   "avg_available": 264.2,
-   "reads": 46,
+   "avg_available": 265.2,
+   "reads": 56,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 2.0,
-   "avg_available": 264.2,
+   "avg_trips_per_day": 3.0,
+   "avg_available": 265.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 1.0,
-    "DACIA Sandero": 1.0
+    "DACIA Sandero": 1.0,
+    "RENAULT Arkana": 1.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 442.0,
+   "avg_trips_per_day": 442.4,
    "avg_available": 188.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 230.6,
     "DACIA Sandero": 82.7,
-    "RENAULT Arkana": 77.0,
+    "RENAULT Arkana": 77.3,
     "RENAULT Master": 29.4,
     "DACIA Dokker": 13.3,
-    "RENAULT Kangoo": 7.3,
+    "RENAULT Kangoo": 7.4,
     "RENAULT Express": 1.7
    }
   },
   "miesiac": {
    "days": 30,
-   "avg_trips_per_day": 610.9,
+   "avg_trips_per_day": 611.0,
    "avg_available": 302.3,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 260.7,
-    "RENAULT Arkana": 176.2,
+    "RENAULT Arkana": 176.3,
     "DACIA Sandero": 84.8,
     "RENAULT Master": 51.4,
     "DACIA Dokker": 26.9,
-    "RENAULT Kangoo": 9.2,
+    "RENAULT Kangoo": 9.3,
     "RENAULT Express": 1.6
    }
   }
