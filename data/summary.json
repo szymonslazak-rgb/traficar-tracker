@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:26:25Z",
+ "generated_at": "2026-12-27T11:36:25Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -507,10 +507,10 @@
   },
   {
    "day": "2026-12-24",
-   "trips": 338,
+   "trips": 339,
    "reservations": 70,
    "trips_by_model": {
-    "RENAULT Clio V": 208,
+    "RENAULT Clio V": 209,
     "DACIA Sandero": 62,
     "RENAULT Arkana": 49,
     "DACIA Dokker": 8,
@@ -539,10 +539,10 @@
   },
   {
    "day": "2026-12-26",
-   "trips": 349,
+   "trips": 350,
    "reservations": 54,
    "trips_by_model": {
-    "RENAULT Clio V": 190,
+    "RENAULT Clio V": 191,
     "RENAULT Arkana": 82,
     "DACIA Sandero": 58,
     "RENAULT Master": 11,
@@ -555,26 +555,26 @@
   },
   {
    "day": "2026-12-27",
-   "trips": 53,
+   "trips": 54,
    "reservations": 10,
    "trips_by_model": {
-    "RENAULT Clio V": 29,
+    "RENAULT Clio V": 30,
     "DACIA Sandero": 13,
     "RENAULT Arkana": 10,
     "RENAULT Master": 1
    },
-   "avg_available": 274.6,
-   "reads": 746,
+   "avg_available": 274.2,
+   "reads": 756,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 53.0,
-   "avg_available": 274.6,
+   "avg_trips_per_day": 54.0,
+   "avg_available": 274.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 29.0,
+    "RENAULT Clio V": 30.0,
     "DACIA Sandero": 13.0,
     "RENAULT Arkana": 10.0,
     "RENAULT Master": 1.0
@@ -582,10 +582,10 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 445.3,
+   "avg_trips_per_day": 445.6,
    "avg_available": 188.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 231.9,
+    "RENAULT Clio V": 232.1,
     "DACIA Sandero": 83.6,
     "RENAULT Arkana": 78.0,
     "RENAULT Master": 29.4,
@@ -596,10 +596,10 @@
   },
   "miesiac": {
    "days": 30,
-   "avg_trips_per_day": 611.6,
+   "avg_trips_per_day": 611.7,
    "avg_available": 302.3,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 261.0,
+    "RENAULT Clio V": 261.1,
     "RENAULT Arkana": 176.4,
     "DACIA Sandero": 85.0,
     "RENAULT Master": 51.4,
