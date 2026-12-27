@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:16:24Z",
+ "generated_at": "2026-12-27T09:26:24Z",
  "zone": "Kraków",
  "days": [
   {
@@ -409,7 +409,7 @@
   {
    "day": "2026-12-27",
    "trips": 20,
-   "reservations": 2,
+   "reservations": 3,
    "trips_by_model": {
     "RENAULT Clio V": 12,
     "DACIA Sandero": 5,
@@ -417,7 +417,7 @@
     "RENAULT Kangoo": 1
    },
    "avg_available": 126.2,
-   "reads": 616,
+   "reads": 626,
    "coverage_pct": 100.0
   }
  ],
