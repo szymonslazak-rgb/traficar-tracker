@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:36:25Z",
+ "generated_at": "2026-12-27T14:42:25Z",
  "zone": "Kraków",
  "days": [
   {
@@ -408,32 +408,32 @@
   },
   {
    "day": "2026-12-27",
-   "trips": 90,
-   "reservations": 18,
+   "trips": 93,
+   "reservations": 19,
    "trips_by_model": {
-    "RENAULT Clio V": 44,
+    "RENAULT Clio V": 46,
     "DACIA Sandero": 28,
     "RENAULT Master": 8,
-    "RENAULT Arkana": 4,
+    "RENAULT Arkana": 5,
     "RENAULT Kangoo": 4,
     "DACIA Dokker": 1,
     "RENAULT Express": 1
    },
-   "avg_available": 120.0,
-   "reads": 936,
-   "coverage_pct": 100.0
+   "avg_available": 119.9,
+   "reads": 941,
+   "coverage_pct": 99.9
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 90.0,
-   "avg_available": 120.0,
+   "avg_trips_per_day": 93.0,
+   "avg_available": 119.9,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 44.0,
+    "RENAULT Clio V": 46.0,
     "DACIA Sandero": 28.0,
     "RENAULT Master": 8.0,
-    "RENAULT Arkana": 4.0,
+    "RENAULT Arkana": 5.0,
     "RENAULT Kangoo": 4.0,
     "DACIA Dokker": 1.0,
     "RENAULT Express": 1.0
