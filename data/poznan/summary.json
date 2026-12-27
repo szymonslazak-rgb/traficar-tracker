@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:00:55Z",
+ "generated_at": "2026-12-27T23:10:55Z",
  "zone": "Poznań",
  "days": [
   {
@@ -406,7 +406,7 @@
    "reservations": 0,
    "trips_by_model": {},
    "avg_available": 48.0,
-   "reads": 1,
+   "reads": 11,
    "coverage_pct": 100.0
   }
  ],
