@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T03:50:47Z",
+ "generated_at": "2026-12-27T04:00:47Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -539,10 +539,10 @@
   },
   {
    "day": "2026-12-26",
-   "trips": 346,
+   "trips": 347,
    "reservations": 54,
    "trips_by_model": {
-    "RENAULT Clio V": 188,
+    "RENAULT Clio V": 189,
     "RENAULT Arkana": 82,
     "DACIA Sandero": 57,
     "RENAULT Master": 11,
@@ -562,8 +562,8 @@
     "RENAULT Arkana": 4,
     "DACIA Sandero": 3
    },
-   "avg_available": 274.5,
-   "reads": 291,
+   "avg_available": 274.7,
+   "reads": 301,
    "coverage_pct": 100.0
   }
  ],
@@ -571,7 +571,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 12.0,
-   "avg_available": 274.5,
+   "avg_available": 274.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 5.0,
     "RENAULT Arkana": 4.0,
@@ -580,10 +580,10 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 443.6,
+   "avg_trips_per_day": 443.7,
    "avg_available": 188.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 231.1,
+    "RENAULT Clio V": 231.3,
     "DACIA Sandero": 83.1,
     "RENAULT Arkana": 77.4,
     "RENAULT Master": 29.4,
@@ -594,7 +594,7 @@
   },
   "miesiac": {
    "days": 30,
-   "avg_trips_per_day": 611.2,
+   "avg_trips_per_day": 611.3,
    "avg_available": 302.3,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 260.9,
