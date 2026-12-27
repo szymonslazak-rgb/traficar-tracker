@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:25:17Z",
+ "generated_at": "2026-12-27T16:35:17Z",
  "zone": "Poznań",
  "days": [
   {
@@ -397,8 +397,8 @@
     "DACIA Dokker": 1
    },
    "avg_available": 40.4,
-   "reads": 971,
-   "coverage_pct": 92.9
+   "reads": 981,
+   "coverage_pct": 93.0
   }
  ],
  "periods": {
