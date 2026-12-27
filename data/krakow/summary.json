@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:45:26Z",
+ "generated_at": "2026-12-27T00:55:26Z",
  "zone": "Kraków",
  "days": [
   {
@@ -408,23 +408,23 @@
   },
   {
    "day": "2026-12-27",
-   "trips": 1,
+   "trips": 2,
    "reservations": 0,
    "trips_by_model": {
-    "RENAULT Clio V": 1
+    "RENAULT Clio V": 2
    },
-   "avg_available": 118.2,
-   "reads": 106,
+   "avg_available": 118.5,
+   "reads": 116,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 1.0,
-   "avg_available": 118.2,
+   "avg_trips_per_day": 2.0,
+   "avg_available": 118.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 1.0
+    "RENAULT Clio V": 2.0
    }
   },
   "tydzien": {
