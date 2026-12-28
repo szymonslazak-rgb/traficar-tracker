@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:36:18Z",
+ "generated_at": "2026-12-28T08:46:18Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -378,12 +378,12 @@
   },
   {
    "day": "2026-12-23",
-   "trips": 1073,
+   "trips": 1074,
    "reservations": 223,
    "trips_by_model": {
     "RENAULT Clio V": 555,
     "DACIA Sandero": 272,
-    "RENAULT Arkana": 138,
+    "RENAULT Arkana": 139,
     "RENAULT Master": 64,
     "DACIA Dokker": 20,
     "RENAULT Kangoo": 19,
@@ -461,41 +461,41 @@
   },
   {
    "day": "2026-12-28",
-   "trips": 120,
-   "reservations": 32,
+   "trips": 125,
+   "reservations": 33,
    "trips_by_model": {
-    "RENAULT Clio V": 60,
-    "RENAULT Arkana": 26,
-    "DACIA Sandero": 26,
+    "RENAULT Clio V": 63,
+    "RENAULT Arkana": 27,
+    "DACIA Sandero": 27,
     "RENAULT Kangoo": 5,
     "RENAULT Master": 3
    },
-   "avg_available": 316.3,
-   "reads": 576,
+   "avg_available": 315.8,
+   "reads": 586,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 120.0,
-   "avg_available": 316.3,
+   "avg_trips_per_day": 125.0,
+   "avg_available": 315.8,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 60.0,
-    "RENAULT Arkana": 26.0,
-    "DACIA Sandero": 26.0,
+    "RENAULT Clio V": 63.0,
+    "RENAULT Arkana": 27.0,
+    "DACIA Sandero": 27.0,
     "RENAULT Kangoo": 5.0,
     "RENAULT Master": 3.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 808.4,
+   "avg_trips_per_day": 808.6,
    "avg_available": 219.1,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 418.4,
     "DACIA Sandero": 218.0,
-    "RENAULT Arkana": 117.4,
+    "RENAULT Arkana": 117.6,
     "RENAULT Master": 32.3,
     "DACIA Dokker": 11.1,
     "RENAULT Kangoo": 8.1,
@@ -509,7 +509,7 @@
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 485.3,
     "DACIA Sandero": 272.9,
-    "RENAULT Arkana": 174.0,
+    "RENAULT Arkana": 174.1,
     "RENAULT Master": 55.0,
     "DACIA Dokker": 20.4,
     "RENAULT Kangoo": 11.5,
