@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:31:44Z",
+ "generated_at": "2026-12-28T11:41:44Z",
  "zone": "Kraków",
  "days": [
   {
@@ -326,11 +326,11 @@
   },
   {
    "day": "2026-12-22",
-   "trips": 319,
+   "trips": 320,
    "reservations": 55,
    "trips_by_model": {
     "RENAULT Clio V": 140,
-    "DACIA Sandero": 80,
+    "DACIA Sandero": 81,
     "RENAULT Master": 38,
     "DACIA Dokker": 30,
     "RENAULT Kangoo": 17,
@@ -425,32 +425,32 @@
   },
   {
    "day": "2026-12-28",
-   "trips": 106,
-   "reservations": 42,
+   "trips": 111,
+   "reservations": 43,
    "trips_by_model": {
-    "DACIA Sandero": 48,
-    "RENAULT Clio V": 36,
+    "DACIA Sandero": 49,
+    "RENAULT Clio V": 39,
     "RENAULT Arkana": 8,
-    "RENAULT Master": 7,
+    "RENAULT Master": 8,
     "DACIA Dokker": 3,
     "RENAULT Kangoo": 2,
     "RENAULT Express": 2
    },
-   "avg_available": 143.5,
-   "reads": 751,
+   "avg_available": 143.0,
+   "reads": 761,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 106.0,
-   "avg_available": 143.5,
+   "avg_trips_per_day": 111.0,
+   "avg_available": 143.0,
    "avg_trips_per_day_by_model": {
-    "DACIA Sandero": 48.0,
-    "RENAULT Clio V": 36.0,
+    "DACIA Sandero": 49.0,
+    "RENAULT Clio V": 39.0,
     "RENAULT Arkana": 8.0,
-    "RENAULT Master": 7.0,
+    "RENAULT Master": 8.0,
     "DACIA Dokker": 3.0,
     "RENAULT Kangoo": 2.0,
     "RENAULT Express": 2.0
@@ -458,11 +458,11 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 225.3,
+   "avg_trips_per_day": 225.4,
    "avg_available": 75.0,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 103.7,
-    "DACIA Sandero": 60.3,
+    "DACIA Sandero": 60.4,
     "RENAULT Master": 20.0,
     "DACIA Dokker": 16.4,
     "RENAULT Arkana": 10.6,
@@ -472,7 +472,7 @@
   },
   "miesiac": {
    "days": 25,
-   "avg_trips_per_day": 422.3,
+   "avg_trips_per_day": 422.4,
    "avg_available": 154.8,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 198.0,
