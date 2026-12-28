@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:31:44Z",
+ "generated_at": "2026-12-28T13:41:44Z",
  "zone": "Kraków",
  "days": [
   {
@@ -343,14 +343,14 @@
   },
   {
    "day": "2026-12-23",
-   "trips": 199,
+   "trips": 200,
    "reservations": 43,
    "trips_by_model": {
     "RENAULT Clio V": 61,
     "DACIA Sandero": 39,
     "DACIA Dokker": 38,
     "RENAULT Master": 31,
-    "RENAULT Kangoo": 14,
+    "RENAULT Kangoo": 15,
     "RENAULT Express": 11,
     "RENAULT Arkana": 5
    },
@@ -425,40 +425,40 @@
   },
   {
    "day": "2026-12-28",
-   "trips": 157,
-   "reservations": 52,
+   "trips": 161,
+   "reservations": 53,
    "trips_by_model": {
     "DACIA Sandero": 63,
     "RENAULT Clio V": 55,
-    "RENAULT Master": 14,
+    "RENAULT Master": 16,
     "RENAULT Arkana": 12,
+    "DACIA Dokker": 7,
     "RENAULT Kangoo": 6,
-    "DACIA Dokker": 5,
     "RENAULT Express": 2
    },
-   "avg_available": 136.8,
-   "reads": 871,
+   "avg_available": 136.3,
+   "reads": 881,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 157.0,
-   "avg_available": 136.8,
+   "avg_trips_per_day": 161.0,
+   "avg_available": 136.3,
    "avg_trips_per_day_by_model": {
     "DACIA Sandero": 63.0,
     "RENAULT Clio V": 55.0,
-    "RENAULT Master": 14.0,
+    "RENAULT Master": 16.0,
     "RENAULT Arkana": 12.0,
+    "DACIA Dokker": 7.0,
     "RENAULT Kangoo": 6.0,
-    "DACIA Dokker": 5.0,
     "RENAULT Express": 2.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 226.1,
+   "avg_trips_per_day": 226.3,
    "avg_available": 75.0,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 104.3,
@@ -466,7 +466,7 @@
     "RENAULT Master": 20.1,
     "DACIA Dokker": 16.4,
     "RENAULT Arkana": 10.6,
-    "RENAULT Kangoo": 9.9,
+    "RENAULT Kangoo": 10.0,
     "RENAULT Express": 4.4
    }
   },
@@ -480,7 +480,7 @@
     "RENAULT Arkana": 47.3,
     "RENAULT Master": 39.5,
     "DACIA Dokker": 22.2,
-    "RENAULT Kangoo": 14.6,
+    "RENAULT Kangoo": 14.7,
     "RENAULT Express": 5.6
    }
   }
