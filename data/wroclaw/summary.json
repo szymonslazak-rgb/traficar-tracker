@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:50:55Z",
+ "generated_at": "2026-12-28T02:00:55Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -413,8 +413,8 @@
     "RENAULT Clio V": 4,
     "RENAULT Arkana": 1
    },
-   "avg_available": 51.7,
-   "reads": 171,
+   "avg_available": 51.9,
+   "reads": 181,
    "coverage_pct": 100.0
   }
  ],
@@ -422,7 +422,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 5.0,
-   "avg_available": 51.7,
+   "avg_available": 51.9,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 4.0,
     "RENAULT Arkana": 1.0
