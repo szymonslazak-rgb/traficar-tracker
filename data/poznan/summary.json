@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:50:55Z",
+ "generated_at": "2026-12-28T03:00:55Z",
  "zone": "Poznań",
  "days": [
   {
@@ -408,8 +408,8 @@
     "RENAULT Arkana": 2,
     "DACIA Sandero": 1
    },
-   "avg_available": 49.8,
-   "reads": 231,
+   "avg_available": 49.9,
+   "reads": 241,
    "coverage_pct": 100.0
   }
  ],
@@ -417,7 +417,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 3.0,
-   "avg_available": 49.8,
+   "avg_available": 49.9,
    "avg_trips_per_day_by_model": {
     "RENAULT Arkana": 2.0,
     "DACIA Sandero": 1.0
