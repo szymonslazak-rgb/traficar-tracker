@@ -1,2 +1,3 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 66659,KK02966,DACIA Sandero,2026-12-28T23:01:42Z,2026-12-28T23:04:42Z,3.0,0.0,93.0,93.0,587,376,rezerwacja,,52.422586,17.080107,52.422586,17.080107
+66659,KK02966,DACIA Sandero,2026-12-29T01:15:10Z,2026-12-29T01:32:10Z,17.0,0.0,93.0,93.0,376,376,rezerwacja,start niepewny,52.422586,17.080107,52.422586,17.080107
