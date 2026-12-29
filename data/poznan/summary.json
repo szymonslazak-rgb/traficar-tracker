@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:34:11Z",
+ "generated_at": "2026-12-29T03:44:11Z",
  "zone": "Poznań",
  "days": [
   {
@@ -418,23 +418,23 @@
   },
   {
    "day": "2026-12-29",
-   "trips": 2,
+   "trips": 3,
    "reservations": 3,
    "trips_by_model": {
-    "DACIA Sandero": 2
+    "DACIA Sandero": 3
    },
    "avg_available": 56.5,
-   "reads": 153,
-   "coverage_pct": 55.8
+   "reads": 163,
+   "coverage_pct": 57.4
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 2.0,
+   "avg_trips_per_day": 3.0,
    "avg_available": 56.5,
    "avg_trips_per_day_by_model": {
-    "DACIA Sandero": 2.0
+    "DACIA Sandero": 3.0
    }
   },
   "tydzien": {
