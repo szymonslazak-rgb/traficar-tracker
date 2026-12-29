@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:34:19Z",
+ "generated_at": "2026-12-29T09:44:19Z",
  "zone": "Poznań",
  "days": [
   {
@@ -427,16 +427,16 @@
     "DACIA Dokker": 1,
     "RENAULT Master": 1
    },
-   "avg_available": 53.2,
-   "reads": 428,
-   "coverage_pct": 67.5
+   "avg_available": 52.8,
+   "reads": 438,
+   "coverage_pct": 68.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
    "avg_trips_per_day": 18.0,
-   "avg_available": 53.2,
+   "avg_available": 52.8,
    "avg_trips_per_day_by_model": {
     "DACIA Sandero": 7.0,
     "RENAULT Arkana": 5.0,
