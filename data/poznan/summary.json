@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:14:11Z",
+ "generated_at": "2026-12-29T06:24:11Z",
  "zone": "Poznań",
  "days": [
   {
@@ -425,8 +425,8 @@
     "RENAULT Arkana": 1
    },
    "avg_available": 56.0,
-   "reads": 313,
-   "coverage_pct": 72.1
+   "reads": 323,
+   "coverage_pct": 72.7
   }
  ],
  "periods": {
