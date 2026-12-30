@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:07:59Z",
+ "generated_at": "2026-12-30T22:17:59Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -426,11 +426,11 @@
   },
   {
    "day": "2026-12-29",
-   "trips": 138,
+   "trips": 140,
    "reservations": 22,
    "trips_by_model": {
-    "RENAULT Clio V": 64,
-    "RENAULT Arkana": 45,
+    "RENAULT Clio V": 65,
+    "RENAULT Arkana": 46,
     "DACIA Sandero": 14,
     "DACIA Dokker": 7,
     "RENAULT Kangoo": 5,
@@ -442,30 +442,30 @@
   },
   {
    "day": "2026-12-30",
-   "trips": 123,
+   "trips": 125,
    "reservations": 25,
    "trips_by_model": {
-    "RENAULT Clio V": 55,
-    "RENAULT Arkana": 33,
+    "RENAULT Clio V": 56,
+    "RENAULT Arkana": 34,
     "DACIA Sandero": 13,
     "DACIA Dokker": 9,
     "RENAULT Master": 6,
     "RENAULT Kangoo": 5,
     "RENAULT Express": 2
    },
-   "avg_available": 48.4,
-   "reads": 1259,
+   "avg_available": 48.5,
+   "reads": 1269,
    "coverage_pct": 90.8
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 123.0,
-   "avg_available": 48.4,
+   "avg_trips_per_day": 125.0,
+   "avg_available": 48.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 55.0,
-    "RENAULT Arkana": 33.0,
+    "RENAULT Clio V": 56.0,
+    "RENAULT Arkana": 34.0,
     "DACIA Sandero": 13.0,
     "DACIA Dokker": 9.0,
     "RENAULT Master": 6.0,
@@ -475,11 +475,11 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 113.9,
+   "avg_trips_per_day": 114.1,
    "avg_available": 34.6,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 51.6,
-    "RENAULT Arkana": 34.7,
+    "RENAULT Clio V": 51.7,
+    "RENAULT Arkana": 34.9,
     "DACIA Sandero": 13.1,
     "DACIA Dokker": 6.4,
     "RENAULT Master": 6.0,
@@ -489,10 +489,10 @@
   },
   "miesiac": {
    "days": 27,
-   "avg_trips_per_day": 136.8,
+   "avg_trips_per_day": 136.9,
    "avg_available": 48.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 60.5,
+    "RENAULT Clio V": 60.6,
     "RENAULT Arkana": 45.7,
     "DACIA Sandero": 10.7,
     "RENAULT Master": 9.2,
