@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:08:26Z",
+ "generated_at": "2026-12-30T14:18:26Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -556,13 +556,13 @@
   },
   {
    "day": "2026-12-29",
-   "trips": 554,
+   "trips": 555,
    "reservations": 105,
    "trips_by_model": {
     "RENAULT Clio V": 218,
     "RENAULT Arkana": 145,
     "DACIA Sandero": 85,
-    "RENAULT Master": 67,
+    "RENAULT Master": 68,
     "DACIA Dokker": 32,
     "RENAULT Kangoo": 7
    },
@@ -572,30 +572,30 @@
   },
   {
    "day": "2026-12-30",
-   "trips": 218,
-   "reservations": 66,
+   "trips": 230,
+   "reservations": 69,
    "trips_by_model": {
-    "RENAULT Clio V": 90,
-    "RENAULT Arkana": 56,
-    "DACIA Sandero": 42,
+    "RENAULT Clio V": 94,
+    "RENAULT Arkana": 61,
+    "DACIA Sandero": 45,
     "RENAULT Master": 19,
     "DACIA Dokker": 8,
     "RENAULT Kangoo": 3
    },
-   "avg_available": 296.1,
-   "reads": 884,
+   "avg_available": 295.3,
+   "reads": 894,
    "coverage_pct": 97.4
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 218.0,
-   "avg_available": 296.1,
+   "avg_trips_per_day": 230.0,
+   "avg_available": 295.3,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 90.0,
-    "RENAULT Arkana": 56.0,
-    "DACIA Sandero": 42.0,
+    "RENAULT Clio V": 94.0,
+    "RENAULT Arkana": 61.0,
+    "DACIA Sandero": 45.0,
     "RENAULT Master": 19.0,
     "DACIA Dokker": 8.0,
     "RENAULT Kangoo": 3.0
@@ -603,13 +603,13 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 436.6,
+   "avg_trips_per_day": 436.7,
    "avg_available": 215.2,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 210.7,
     "RENAULT Arkana": 94.9,
     "DACIA Sandero": 77.3,
-    "RENAULT Master": 32.4,
+    "RENAULT Master": 32.6,
     "DACIA Dokker": 14.1,
     "RENAULT Kangoo": 6.7,
     "RENAULT Express": 0.4
@@ -617,7 +617,7 @@
   },
   "miesiac": {
    "days": 30,
-   "avg_trips_per_day": 588.3,
+   "avg_trips_per_day": 588.4,
    "avg_available": 285.5,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 254.7,
