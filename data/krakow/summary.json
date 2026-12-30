@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:07:59Z",
+ "generated_at": "2026-12-30T19:17:59Z",
  "zone": "Kraków",
  "days": [
   {
@@ -425,7 +425,7 @@
   },
   {
    "day": "2026-12-28",
-   "trips": 433,
+   "trips": 434,
    "reservations": 85,
    "trips_by_model": {
     "RENAULT Clio V": 178,
@@ -433,7 +433,7 @@
     "RENAULT Master": 55,
     "RENAULT Arkana": 29,
     "DACIA Dokker": 20,
-    "RENAULT Kangoo": 13,
+    "RENAULT Kangoo": 14,
     "RENAULT Express": 6
    },
    "avg_available": 135.6,
@@ -459,32 +459,32 @@
   },
   {
    "day": "2026-12-30",
-   "trips": 326,
+   "trips": 333,
    "reservations": 63,
    "trips_by_model": {
-    "RENAULT Clio V": 132,
-    "DACIA Sandero": 97,
-    "RENAULT Master": 48,
-    "RENAULT Arkana": 21,
+    "RENAULT Clio V": 133,
+    "DACIA Sandero": 101,
+    "RENAULT Master": 49,
+    "RENAULT Arkana": 22,
     "DACIA Dokker": 18,
     "RENAULT Kangoo": 9,
     "RENAULT Express": 1
    },
-   "avg_available": 132.2,
-   "reads": 1079,
-   "coverage_pct": 89.4
+   "avg_available": 132.0,
+   "reads": 1089,
+   "coverage_pct": 89.5
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 326.0,
-   "avg_available": 132.2,
+   "avg_trips_per_day": 333.0,
+   "avg_available": 132.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 132.0,
-    "DACIA Sandero": 97.0,
-    "RENAULT Master": 48.0,
-    "RENAULT Arkana": 21.0,
+    "RENAULT Clio V": 133.0,
+    "DACIA Sandero": 101.0,
+    "RENAULT Master": 49.0,
+    "RENAULT Arkana": 22.0,
     "DACIA Dokker": 18.0,
     "RENAULT Kangoo": 9.0,
     "RENAULT Express": 1.0
@@ -492,7 +492,7 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 239.6,
+   "avg_trips_per_day": 239.7,
    "avg_available": 93.4,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 105.4,
@@ -500,7 +500,7 @@
     "RENAULT Master": 24.7,
     "RENAULT Arkana": 19.6,
     "DACIA Dokker": 13.7,
-    "RENAULT Kangoo": 7.9,
+    "RENAULT Kangoo": 8.0,
     "RENAULT Express": 3.6
    }
   },
