@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:38:40Z",
+ "generated_at": "2026-12-30T05:48:40Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -447,8 +447,8 @@
    "trips_by_model": {
     "DACIA Sandero": 1
    },
-   "avg_available": 59.6,
-   "reads": 399,
+   "avg_available": 59.7,
+   "reads": 409,
    "coverage_pct": 100.0
   }
  ],
@@ -456,7 +456,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 1.0,
-   "avg_available": 59.6,
+   "avg_available": 59.7,
    "avg_trips_per_day_by_model": {
     "DACIA Sandero": 1.0
    }
