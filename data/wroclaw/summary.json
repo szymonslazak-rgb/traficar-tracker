@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:57:59Z",
+ "generated_at": "2026-12-30T23:07:59Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -454,51 +454,52 @@
     "RENAULT Express": 2
    },
    "avg_available": 48.9,
-   "reads": 1309,
-   "coverage_pct": 91.1
+   "reads": 1311,
+   "coverage_pct": 91.0
+  },
+  {
+   "day": "2026-12-31",
+   "trips": 0,
+   "reservations": 0,
+   "trips_by_model": {},
+   "avg_available": 61.0,
+   "reads": 8,
+   "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 128.0,
-   "avg_available": 48.9,
-   "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 58.0,
-    "RENAULT Arkana": 34.0,
-    "DACIA Sandero": 13.0,
-    "DACIA Dokker": 10.0,
-    "RENAULT Master": 6.0,
-    "RENAULT Kangoo": 5.0,
-    "RENAULT Express": 2.0
-   }
+   "avg_trips_per_day": 0.0,
+   "avg_available": 61.0,
+   "avg_trips_per_day_by_model": {}
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 114.1,
-   "avg_available": 34.6,
+   "avg_trips_per_day": 113.3,
+   "avg_available": 38.2,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 51.7,
-    "RENAULT Arkana": 34.9,
-    "DACIA Sandero": 13.1,
-    "DACIA Dokker": 6.4,
-    "RENAULT Master": 6.0,
-    "RENAULT Kangoo": 1.7,
-    "RENAULT Express": 0.3
+    "RENAULT Clio V": 52.3,
+    "RENAULT Arkana": 35.6,
+    "DACIA Sandero": 11.7,
+    "DACIA Dokker": 5.9,
+    "RENAULT Master": 5.4,
+    "RENAULT Kangoo": 2.0,
+    "RENAULT Express": 0.4
    }
   },
   "miesiac": {
-   "days": 27,
-   "avg_trips_per_day": 136.9,
+   "days": 28,
+   "avg_trips_per_day": 136.5,
    "avg_available": 48.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 60.6,
-    "RENAULT Arkana": 45.7,
-    "DACIA Sandero": 10.7,
-    "RENAULT Master": 9.2,
-    "DACIA Dokker": 7.6,
-    "RENAULT Kangoo": 2.3,
-    "RENAULT Express": 0.8
+    "RENAULT Clio V": 60.5,
+    "RENAULT Arkana": 45.3,
+    "DACIA Sandero": 10.8,
+    "RENAULT Master": 9.1,
+    "DACIA Dokker": 7.7,
+    "RENAULT Kangoo": 2.4,
+    "RENAULT Express": 0.9
    }
   }
  }
