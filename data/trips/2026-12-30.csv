@@ -1,3 +1,4 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 68946,KK06480,DACIA Sandero,2026-12-29T23:08:16Z,2026-12-29T23:53:16Z,45.0,5.14,26.0,95.0,104,600,przejazd,,52.232215,20.911048,52.235531,20.986268
 66788,SK852WK,DACIA Sandero,2026-12-29T23:33:16Z,2026-12-29T23:54:16Z,21.0,1.03,65.0,65.0,264,412,przejazd,,52.248253,20.953067,52.244513,20.966954
+66788,SK852WK,DACIA Sandero,2026-12-30T00:05:16Z,2026-12-30T00:12:16Z,7.0,1.52,65.0,63.0,412,400,przejazd,,52.244513,20.966954,52.256282,20.978265
