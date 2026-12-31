@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:23:58Z",
+ "generated_at": "2026-12-31T12:33:58Z",
  "zone": "Kraków",
  "days": [
   {
@@ -459,12 +459,12 @@
   },
   {
    "day": "2026-12-30",
-   "trips": 432,
+   "trips": 433,
    "reservations": 71,
    "trips_by_model": {
     "RENAULT Clio V": 176,
     "DACIA Sandero": 131,
-    "RENAULT Master": 55,
+    "RENAULT Master": 56,
     "RENAULT Arkana": 32,
     "DACIA Dokker": 21,
     "RENAULT Kangoo": 13,
@@ -476,29 +476,29 @@
   },
   {
    "day": "2026-12-31",
-   "trips": 117,
-   "reservations": 22,
+   "trips": 121,
+   "reservations": 23,
    "trips_by_model": {
-    "DACIA Sandero": 47,
-    "RENAULT Clio V": 46,
+    "DACIA Sandero": 49,
+    "RENAULT Clio V": 48,
     "RENAULT Master": 9,
     "DACIA Dokker": 8,
     "RENAULT Arkana": 5,
     "RENAULT Kangoo": 2
    },
-   "avg_available": 144.0,
-   "reads": 763,
-   "coverage_pct": 95.0
+   "avg_available": 143.3,
+   "reads": 773,
+   "coverage_pct": 95.1
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 117.0,
-   "avg_available": 144.0,
+   "avg_trips_per_day": 121.0,
+   "avg_available": 143.3,
    "avg_trips_per_day_by_model": {
-    "DACIA Sandero": 47.0,
-    "RENAULT Clio V": 46.0,
+    "DACIA Sandero": 49.0,
+    "RENAULT Clio V": 48.0,
     "RENAULT Master": 9.0,
     "DACIA Dokker": 8.0,
     "RENAULT Arkana": 5.0,
@@ -507,12 +507,12 @@
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 274.0,
+   "avg_trips_per_day": 274.1,
    "avg_available": 105.8,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 122.0,
     "DACIA Sandero": 78.0,
-    "RENAULT Master": 28.3,
+    "RENAULT Master": 28.4,
     "RENAULT Arkana": 24.3,
     "DACIA Dokker": 11.3,
     "RENAULT Kangoo": 7.6,
@@ -521,13 +521,13 @@
   },
   "miesiac": {
    "days": 28,
-   "avg_trips_per_day": 424.2,
+   "avg_trips_per_day": 424.3,
    "avg_available": 153.3,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 196.5,
     "DACIA Sandero": 98.2,
     "RENAULT Arkana": 46.5,
-    "RENAULT Master": 41.1,
+    "RENAULT Master": 41.2,
     "DACIA Dokker": 21.9,
     "RENAULT Kangoo": 14.6,
     "RENAULT Express": 5.4
