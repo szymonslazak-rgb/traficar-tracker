@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:37:56Z",
+ "generated_at": "2026-12-31T21:47:56Z",
  "zone": "Kraków",
  "days": [
   {
@@ -487,16 +487,16 @@
     "RENAULT Kangoo": 8,
     "RENAULT Express": 2
    },
-   "avg_available": 124.8,
-   "reads": 1208,
-   "coverage_pct": 89.0
+   "avg_available": 124.7,
+   "reads": 1218,
+   "coverage_pct": 89.1
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
    "avg_trips_per_day": 314.0,
-   "avg_available": 124.8,
+   "avg_available": 124.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 138.0,
     "DACIA Sandero": 109.0,
