@@ -1,3 +1,4 @@
 car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
 68759,KK09391,DACIA Sandero,2026-12-31T23:09:56Z,2026-12-31T23:24:56Z,15.0,0.0,37.0,37.0,152,152,rezerwacja,,52.245732,21.017578,52.245732,21.017578
 78774,WE1AH39,RENAULT Arkana,2026-12-31T23:08:56Z,2026-12-31T23:27:56Z,19.0,0.0,62.0,62.0,248,248,rezerwacja,,52.234292,21.001239,52.234292,21.001239
+78624,DW9UX97,RENAULT Arkana,2026-12-31T23:30:56Z,2026-12-31T23:45:56Z,15.0,0.0,48.0,48.0,342,342,rezerwacja,,52.250339,20.992926,52.250339,20.992926
