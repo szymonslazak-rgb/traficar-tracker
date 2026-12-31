@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:43:23Z",
+ "generated_at": "2026-12-31T00:53:23Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -556,13 +556,13 @@
   },
   {
    "day": "2026-12-30",
-   "trips": 585,
+   "trips": 587,
    "reservations": 117,
    "trips_by_model": {
-    "RENAULT Clio V": 229,
+    "RENAULT Clio V": 230,
     "RENAULT Arkana": 155,
     "DACIA Sandero": 101,
-    "RENAULT Master": 59,
+    "RENAULT Master": 60,
     "DACIA Dokker": 28,
     "RENAULT Kangoo": 12,
     "RENAULT Express": 1
@@ -573,38 +573,38 @@
   },
   {
    "day": "2026-12-31",
-   "trips": 9,
+   "trips": 10,
    "reservations": 3,
    "trips_by_model": {
-    "RENAULT Clio V": 5,
+    "RENAULT Clio V": 6,
     "RENAULT Arkana": 3,
     "DACIA Sandero": 1
    },
-   "avg_available": 318.4,
-   "reads": 103,
+   "avg_available": 319.0,
+   "reads": 113,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 9.0,
-   "avg_available": 318.4,
+   "avg_trips_per_day": 10.0,
+   "avg_available": 319.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 5.0,
+    "RENAULT Clio V": 6.0,
     "RENAULT Arkana": 3.0,
     "DACIA Sandero": 1.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 447.1,
+   "avg_trips_per_day": 447.4,
    "avg_available": 233.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 204.7,
+    "RENAULT Clio V": 204.9,
     "RENAULT Arkana": 108.4,
     "DACIA Sandero": 77.0,
-    "RENAULT Master": 33.9,
+    "RENAULT Master": 34.0,
     "DACIA Dokker": 16.1,
     "RENAULT Kangoo": 6.7,
     "RENAULT Express": 0.3
@@ -612,13 +612,13 @@
   },
   "miesiac": {
    "days": 30,
-   "avg_trips_per_day": 584.2,
+   "avg_trips_per_day": 584.3,
    "avg_available": 280.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 253.0,
     "RENAULT Arkana": 163.4,
     "DACIA Sandero": 85.5,
-    "RENAULT Master": 47.8,
+    "RENAULT Master": 47.9,
     "DACIA Dokker": 24.4,
     "RENAULT Kangoo": 8.7,
     "RENAULT Express": 1.4
