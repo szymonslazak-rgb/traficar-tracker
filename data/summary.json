@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:58:46Z",
+ "generated_at": "2026-12-31T11:08:46Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -540,10 +540,10 @@
   },
   {
    "day": "2026-12-29",
-   "trips": 569,
+   "trips": 570,
    "reservations": 105,
    "trips_by_model": {
-    "RENAULT Clio V": 224,
+    "RENAULT Clio V": 225,
     "RENAULT Arkana": 150,
     "DACIA Sandero": 86,
     "RENAULT Master": 69,
@@ -573,41 +573,41 @@
   },
   {
    "day": "2026-12-31",
-   "trips": 133,
-   "reservations": 34,
+   "trips": 144,
+   "reservations": 37,
    "trips_by_model": {
-    "RENAULT Clio V": 69,
-    "RENAULT Arkana": 41,
+    "RENAULT Clio V": 73,
+    "RENAULT Arkana": 44,
     "DACIA Sandero": 14,
-    "RENAULT Master": 4,
+    "RENAULT Master": 8,
     "DACIA Dokker": 3,
     "RENAULT Kangoo": 2
    },
-   "avg_available": 315.3,
-   "reads": 718,
+   "avg_available": 314.5,
+   "reads": 728,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 133.0,
-   "avg_available": 315.3,
+   "avg_trips_per_day": 144.0,
+   "avg_available": 314.5,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 69.0,
-    "RENAULT Arkana": 41.0,
+    "RENAULT Clio V": 73.0,
+    "RENAULT Arkana": 44.0,
     "DACIA Sandero": 14.0,
-    "RENAULT Master": 4.0,
+    "RENAULT Master": 8.0,
     "DACIA Dokker": 3.0,
     "RENAULT Kangoo": 2.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 451.0,
+   "avg_trips_per_day": 451.1,
    "avg_available": 233.0,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 206.1,
+    "RENAULT Clio V": 206.3,
     "RENAULT Arkana": 109.4,
     "DACIA Sandero": 77.6,
     "RENAULT Master": 34.3,
@@ -618,10 +618,10 @@
   },
   "miesiac": {
    "days": 30,
-   "avg_trips_per_day": 585.1,
+   "avg_trips_per_day": 585.2,
    "avg_available": 280.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 253.3,
+    "RENAULT Clio V": 253.4,
     "RENAULT Arkana": 163.6,
     "DACIA Sandero": 85.7,
     "RENAULT Master": 47.9,
