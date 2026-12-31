@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:23:23Z",
+ "generated_at": "2026-12-31T05:29:23Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -521,8 +521,8 @@
     "DACIA Dokker": 2
    },
    "avg_available": 329.8,
-   "reads": 383,
-   "coverage_pct": 100.0
+   "reads": 388,
+   "coverage_pct": 99.7
   }
  ],
  "periods": {
