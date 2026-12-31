@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:48:46Z",
+ "generated_at": "2026-12-31T09:58:46Z",
  "zone": "Trójmiasto",
  "days": [
   {
@@ -495,14 +495,14 @@
   },
   {
    "day": "2026-12-30",
-   "trips": 880,
+   "trips": 881,
    "reservations": 105,
    "trips_by_model": {
     "RENAULT Clio V": 388,
     "DACIA Sandero": 244,
     "RENAULT Arkana": 153,
     "RENAULT Master": 52,
-    "DACIA Dokker": 25,
+    "DACIA Dokker": 26,
     "RENAULT Kangoo": 14,
     "RENAULT Express": 4
    },
@@ -512,47 +512,47 @@
   },
   {
    "day": "2026-12-31",
-   "trips": 147,
-   "reservations": 40,
+   "trips": 157,
+   "reservations": 44,
    "trips_by_model": {
-    "RENAULT Clio V": 65,
-    "DACIA Sandero": 50,
-    "RENAULT Arkana": 19,
-    "DACIA Dokker": 6,
-    "RENAULT Master": 5,
+    "RENAULT Clio V": 67,
+    "DACIA Sandero": 53,
+    "RENAULT Arkana": 21,
+    "DACIA Dokker": 7,
+    "RENAULT Master": 7,
     "RENAULT Express": 1,
     "RENAULT Kangoo": 1
    },
-   "avg_available": 317.4,
-   "reads": 648,
+   "avg_available": 316.4,
+   "reads": 658,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 147.0,
-   "avg_available": 317.4,
+   "avg_trips_per_day": 157.0,
+   "avg_available": 316.4,
    "avg_trips_per_day_by_model": {
-    "RENAULT Clio V": 65.0,
-    "DACIA Sandero": 50.0,
-    "RENAULT Arkana": 19.0,
-    "DACIA Dokker": 6.0,
-    "RENAULT Master": 5.0,
+    "RENAULT Clio V": 67.0,
+    "DACIA Sandero": 53.0,
+    "RENAULT Arkana": 21.0,
+    "DACIA Dokker": 7.0,
+    "RENAULT Master": 7.0,
     "RENAULT Express": 1.0,
     "RENAULT Kangoo": 1.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 719.4,
+   "avg_trips_per_day": 719.6,
    "avg_available": 237.1,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 352.9,
     "DACIA Sandero": 191.4,
     "RENAULT Arkana": 118.7,
     "RENAULT Master": 31.0,
-    "DACIA Dokker": 12.1,
+    "DACIA Dokker": 12.3,
     "RENAULT Kangoo": 9.6,
     "RENAULT Express": 3.7
    }
