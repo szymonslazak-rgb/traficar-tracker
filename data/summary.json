@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:17:56Z",
+ "generated_at": "2026-12-31T23:27:56Z",
  "zone": "Warszawa",
  "days": [
   {
@@ -524,11 +524,11 @@
   },
   {
    "day": "2026-12-29",
-   "trips": 577,
+   "trips": 578,
    "reservations": 105,
    "trips_by_model": {
     "RENAULT Clio V": 229,
-    "RENAULT Arkana": 153,
+    "RENAULT Arkana": 154,
     "DACIA Sandero": 86,
     "RENAULT Master": 69,
     "DACIA Dokker": 33,
@@ -557,11 +557,11 @@
   },
   {
    "day": "2026-12-31",
-   "trips": 611,
+   "trips": 612,
    "reservations": 104,
    "trips_by_model": {
     "RENAULT Clio V": 257,
-    "RENAULT Arkana": 181,
+    "RENAULT Arkana": 182,
     "DACIA Sandero": 103,
     "RENAULT Master": 34,
     "DACIA Dokker": 24,
@@ -574,28 +574,34 @@
   },
   {
    "day": "2027-01-01",
-   "trips": 0,
-   "reservations": 0,
-   "trips_by_model": {},
-   "avg_available": 281.7,
-   "reads": 18,
+   "trips": 2,
+   "reservations": 2,
+   "trips_by_model": {
+    "DACIA Sandero": 1,
+    "RENAULT Arkana": 1
+   },
+   "avg_available": 280.4,
+   "reads": 28,
    "coverage_pct": 100.0
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 0.0,
-   "avg_available": 281.7,
-   "avg_trips_per_day_by_model": {}
+   "avg_trips_per_day": 2.0,
+   "avg_available": 280.4,
+   "avg_trips_per_day_by_model": {
+    "DACIA Sandero": 1.0,
+    "RENAULT Arkana": 1.0
+   }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 493.7,
+   "avg_trips_per_day": 494.0,
    "avg_available": 254.6,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 214.3,
-    "RENAULT Arkana": 130.3,
+    "RENAULT Arkana": 130.6,
     "DACIA Sandero": 83.4,
     "RENAULT Master": 38.4,
     "DACIA Dokker": 18.7,
@@ -605,11 +611,11 @@
   },
   "miesiac": {
    "days": 30,
-   "avg_trips_per_day": 585.0,
+   "avg_trips_per_day": 585.1,
    "avg_available": 276.7,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 253.7,
-    "RENAULT Arkana": 162.6,
+    "RENAULT Arkana": 162.7,
     "DACIA Sandero": 86.8,
     "RENAULT Master": 47.4,
     "DACIA Dokker": 24.2,
