@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:19:37Z",
+ "generated_at": "2027-01-01T18:29:37Z",
  "zone": "Kraków",
  "days": [
   {
@@ -425,13 +425,13 @@
   },
   {
    "day": "2026-12-28",
-   "trips": 437,
+   "trips": 438,
    "reservations": 85,
    "trips_by_model": {
     "RENAULT Clio V": 180,
     "DACIA Sandero": 132,
     "RENAULT Master": 55,
-    "RENAULT Arkana": 30,
+    "RENAULT Arkana": 31,
     "DACIA Dokker": 20,
     "RENAULT Kangoo": 14,
     "RENAULT Express": 6
@@ -493,42 +493,42 @@
   },
   {
    "day": "2027-01-01",
-   "trips": 186,
+   "trips": 190,
    "reservations": 46,
    "trips_by_model": {
     "RENAULT Clio V": 90,
     "DACIA Sandero": 57,
-    "RENAULT Arkana": 29,
-    "RENAULT Master": 8,
-    "DACIA Dokker": 2
+    "RENAULT Arkana": 31,
+    "RENAULT Master": 9,
+    "DACIA Dokker": 3
    },
-   "avg_available": 139.6,
-   "reads": 943,
-   "coverage_pct": 81.4
+   "avg_available": 139.8,
+   "reads": 953,
+   "coverage_pct": 81.5
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 186.0,
-   "avg_available": 139.6,
+   "avg_trips_per_day": 190.0,
+   "avg_available": 139.8,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 90.0,
     "DACIA Sandero": 57.0,
-    "RENAULT Arkana": 29.0,
-    "RENAULT Master": 8.0,
-    "DACIA Dokker": 2.0
+    "RENAULT Arkana": 31.0,
+    "RENAULT Master": 9.0,
+    "DACIA Dokker": 3.0
    }
   },
   "tydzien": {
    "days": 7,
-   "avg_trips_per_day": 325.9,
+   "avg_trips_per_day": 326.0,
    "avg_available": 117.1,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 145.7,
     "DACIA Sandero": 96.4,
     "RENAULT Master": 30.7,
-    "RENAULT Arkana": 29.0,
+    "RENAULT Arkana": 29.1,
     "DACIA Dokker": 12.9,
     "RENAULT Kangoo": 8.6,
     "RENAULT Express": 2.6
@@ -541,7 +541,7 @@
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 196.3,
     "DACIA Sandero": 99.7,
-    "RENAULT Arkana": 46.2,
+    "RENAULT Arkana": 46.3,
     "RENAULT Master": 40.4,
     "DACIA Dokker": 21.8,
     "RENAULT Kangoo": 14.5,
