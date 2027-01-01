@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+69182,KK62819,RENAULT Arkana,2027-01-01T23:17:52Z,2027-01-01T23:37:52Z,20.0,5.23,66.0,64.0,264,457,przejazd,,52.403025,16.878179,52.441759,16.921831
