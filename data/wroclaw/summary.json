@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:39:37Z",
+ "generated_at": "2027-01-01T16:49:37Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -485,8 +485,8 @@
     "RENAULT Master": 3
    },
    "avg_available": 66.1,
-   "reads": 843,
-   "coverage_pct": 79.6
+   "reads": 853,
+   "coverage_pct": 79.8
   }
  ],
  "periods": {
