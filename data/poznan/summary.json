@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:00:42Z",
+ "generated_at": "2027-01-01T13:10:42Z",
  "zone": "Poznań",
  "days": [
   {
@@ -466,27 +466,27 @@
   },
   {
    "day": "2027-01-01",
-   "trips": 56,
-   "reservations": 20,
+   "trips": 58,
+   "reservations": 21,
    "trips_by_model": {
-    "RENAULT Arkana": 24,
+    "RENAULT Arkana": 25,
     "RENAULT Clio V": 23,
-    "DACIA Sandero": 9
+    "DACIA Sandero": 10
    },
-   "avg_available": 69.6,
-   "reads": 788,
-   "coverage_pct": 93.8
+   "avg_available": 69.7,
+   "reads": 798,
+   "coverage_pct": 93.9
   }
  ],
  "periods": {
   "doba": {
    "days": 1,
-   "avg_trips_per_day": 56.0,
-   "avg_available": 69.6,
+   "avg_trips_per_day": 58.0,
+   "avg_available": 69.7,
    "avg_trips_per_day_by_model": {
-    "RENAULT Arkana": 24.0,
+    "RENAULT Arkana": 25.0,
     "RENAULT Clio V": 23.0,
-    "DACIA Sandero": 9.0
+    "DACIA Sandero": 10.0
    }
   },
   "tydzien": {
