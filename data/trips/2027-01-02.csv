@@ -1,0 +1,2 @@
+car_id,reg_plate,model,start_at,end_at,minutes,distance_km,fuel_start,fuel_end,range_start,range_end,kind,note,start_lat,start_lng,end_lat,end_lng
+80101,WH5155C,RENAULT Clio V,2027-01-01T23:00:52Z,2027-01-01T23:06:52Z,6.0,1.91,25.0,25.0,88,146,przejazd,,52.404155,20.946057,52.390382,20.929279
