@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:15:52Z",
+ "generated_at": "2027-01-02T01:25:52Z",
  "zone": "Poznań",
  "days": [
   {
@@ -485,8 +485,8 @@
    "trips_by_model": {
     "RENAULT Arkana": 2
    },
-   "avg_available": 98.6,
-   "reads": 136,
+   "avg_available": 98.8,
+   "reads": 146,
    "coverage_pct": 100.0
   }
  ],
@@ -494,7 +494,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 2.0,
-   "avg_available": 98.6,
+   "avg_available": 98.8,
    "avg_trips_per_day_by_model": {
     "RENAULT Arkana": 2.0
    }
