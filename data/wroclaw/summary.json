@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:45:53Z",
+ "generated_at": "2027-01-02T01:55:53Z",
  "zone": "Wrocław",
  "days": [
   {
@@ -497,8 +497,8 @@
    "trips_by_model": {
     "RENAULT Clio V": 4
    },
-   "avg_available": 78.4,
-   "reads": 166,
+   "avg_available": 78.5,
+   "reads": 176,
    "coverage_pct": 100.0
   }
  ],
@@ -506,7 +506,7 @@
   "doba": {
    "days": 1,
    "avg_trips_per_day": 4.0,
-   "avg_available": 78.4,
+   "avg_available": 78.5,
    "avg_trips_per_day_by_model": {
     "RENAULT Clio V": 4.0
    }
